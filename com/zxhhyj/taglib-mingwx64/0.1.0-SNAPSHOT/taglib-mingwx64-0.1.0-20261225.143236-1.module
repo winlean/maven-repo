@@ -1,0 +1,95 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../taglib/0.1.0-SNAPSHOT/taglib-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "taglib",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "taglib-mingwX64Main-0.1.0-SNAPSHOT.klib",
+          "url": "taglib-mingwx64-0.1.0-SNAPSHOT.klib",
+          "size": 54436,
+          "sha512": "5fa6c31b21ebefa167e5ef6a4035adaa21a7de438066234d55d1b5462fdc8f3320d9fb1d95e54e32214cd8d5a4e8be644b60857378fafb5aca7cea41cc344332",
+          "sha256": "b6c4ed5801522179d4166a899a9ab2f939d3bbb2ca941702f6513549b93da68a",
+          "sha1": "7f2d1a2916d909bc104c9e464657352dc6a55305",
+          "md5": "4f5e2995fe346fc156016bf6b04c56b8"
+        },
+        {
+          "name": "taglib-mingwX64Cinterop-taglibbridgeMain-0.1.0-SNAPSHOT.klib",
+          "url": "taglib-mingwx64-0.1.0-SNAPSHOT-cinterop-taglibbridge.klib",
+          "size": 984928,
+          "sha512": "8c8e769d67d6089b1be0291e49a075ca670ace82b005fca521b4a63bfa6d31aee505e1881108c93cfd8c7c635b8199165b5967b785101d7ab9a5033b36cfda76",
+          "sha256": "b7d1dcae0e3daef9c1c1f91e5dd12fa7d0f63473d39876f0099c8b85609cdf66",
+          "sha1": "83e155a488acc4dc72575b9ce5c5974e6e74f23d",
+          "md5": "0c420b3bb93ff42d480e742288cf6859"
+        }
+      ]
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "taglib-mingwx64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "taglib-mingwx64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 43963,
+          "sha512": "3edc9ebcee1b7d8299c3d8c85c431f941f5ee6b8335298d9d197b3f79cda72f3c96f23d54eea75c975bdb13e51ee27b7546da73935f4bbd0695eec6d92ffcc3a",
+          "sha256": "23d362d98226cb86a49bd7d26f5b3a419388ac1e2ceedf11d99de110b9e6aeb1",
+          "sha1": "4fbd8f2790bb5d4e1311d0e818deae699bb46c10",
+          "md5": "54e30481df3b5edabce9fcfdbd5e2ccd"
+        }
+      ]
+    }
+  ]
+}

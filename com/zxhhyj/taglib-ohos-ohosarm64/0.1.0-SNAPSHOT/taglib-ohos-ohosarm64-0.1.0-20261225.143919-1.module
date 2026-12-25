@@ -1,0 +1,95 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../taglib-ohos/0.1.0-SNAPSHOT/taglib-ohos-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "taglib-ohos",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "ohosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21-0.2.0-01"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0-0.1.0-07"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0-0.1.0-07"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "taglib-ohos-ohosArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "taglib-ohos-ohosarm64-0.1.0-SNAPSHOT.klib",
+          "size": 54464,
+          "sha512": "6d7c5c871c9e6f13b47f49e2805cdeb7ea96af14f03408bb77d7c7f5552a18f03e602c36ab20a08e62859dea5827355c935fbea73e3b5aa1638db72dbba60bf9",
+          "sha256": "03a7791462a754a628b48fac72eb2f682bd93fb5b2b367ecdcae96d7e3f7c9af",
+          "sha1": "f153d92589525a97257e03c458b2649664b5f523",
+          "md5": "0b8a2cf4e47f09ac7e93ac4ea1839895"
+        },
+        {
+          "name": "taglib-ohos-ohosArm64Cinterop-taglibbridgeMain-0.1.0-SNAPSHOT.klib",
+          "url": "taglib-ohos-ohosarm64-0.1.0-SNAPSHOT-cinterop-taglibbridge.klib",
+          "size": 935484,
+          "sha512": "94db1b2b6c0461a7fd5d51f7ac6c193984f6ddd523d1523718431047ba32eb8c891dc120931020c2e399a922c19fda2ea7a85c63811f7883bf184dad50fa3c31",
+          "sha256": "44f00a0fa2ecabfa5f2ff7e573a0c491636bf562545ca4e357caa13923bb9c9c",
+          "sha1": "54de99cad4dbff285746a007dd0096a6ab7d3218",
+          "md5": "f357b51bb57253f575eb1cb08319342b"
+        }
+      ]
+    },
+    {
+      "name": "ohosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "taglib-ohos-ohosarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "taglib-ohos-ohosarm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 43993,
+          "sha512": "7d84a3e3e47cb5ad5ecdad37ebbcf5078ca741e88d3c7e38e920c724e14cf54903e94bbb8174d63e1854e2f128bb9707ed31b4480aad01c5511f428aca304d8d",
+          "sha256": "d7a0b2deab11eca3019d9379a2e33dbb9458500fd7e234d1e61a6b01672f5bc8",
+          "sha1": "ee6bcdc682e7460dbf41d8b99f6a0140aadf0bf0",
+          "md5": "999d671b65895234c8e1db118ae122a9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "taglib-jni-android",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "taglib-jni-android-0.1.0-SNAPSHOT.aar",
+          "url": "taglib-jni-android-0.1.0-SNAPSHOT.aar",
+          "size": 3057576,
+          "sha512": "4e2939a5a59f5b2cc85a97ff8666606abf0deaa00fb3ec5ac628a13dc5c31af17dc1eb61fda697ffd589ed5ca31835501f378958a881fbb57c8ce8525cd3acd9",
+          "sha256": "a80715b4256a450135dd409bec5e869cae0140fca0968f100c729f174e9c25fc",
+          "sha1": "e3af508080916bc2a4c97df133146f6dfd3a8b8b",
+          "md5": "f14185635a40a4d4f9bf46ba568e1094"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "taglib-jni-android-0.1.0-SNAPSHOT.aar",
+          "url": "taglib-jni-android-0.1.0-SNAPSHOT.aar",
+          "size": 3057576,
+          "sha512": "4e2939a5a59f5b2cc85a97ff8666606abf0deaa00fb3ec5ac628a13dc5c31af17dc1eb61fda697ffd589ed5ca31835501f378958a881fbb57c8ce8525cd3acd9",
+          "sha256": "a80715b4256a450135dd409bec5e869cae0140fca0968f100c729f174e9c25fc",
+          "sha1": "e3af508080916bc2a4c97df133146f6dfd3a8b8b",
+          "md5": "f14185635a40a4d4f9bf46ba568e1094"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "taglib-jni-android-0.1.0-SNAPSHOT-sources.jar",
+          "url": "taglib-jni-android-0.1.0-SNAPSHOT-sources.jar",
+          "size": 36801,
+          "sha512": "2aad1e76b1ec71342b4a88fa475d1c93545599be3f2216cdef50279659137678b837bcc114c50a40bc26599564710e1ad1bae4a27bb8e590d7c75bddd987d97f",
+          "sha256": "f0cf03d2fa144d7dcf20c2db1b9348c68b7de4799eb3c326e6597746d1e81ea8",
+          "sha1": "dc7153857490acde1c792abc48f1b089050291ed",
+          "md5": "c539322f324746fd11fe56256cbafbc2"
+        }
+      ]
+    }
+  ]
+}

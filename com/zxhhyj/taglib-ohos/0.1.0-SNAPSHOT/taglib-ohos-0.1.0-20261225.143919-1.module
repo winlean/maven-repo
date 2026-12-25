@@ -1,0 +1,103 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "taglib-ohos",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21-0.2.0-01"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "taglib-ohos-metadata-0.1.0-SNAPSHOT.jar",
+          "url": "taglib-ohos-0.1.0-SNAPSHOT.jar",
+          "size": 667,
+          "sha512": "cce1821a4e8280577d119d94b02f6dc097104f9768de8966b8f6ac0b42dbd27e443c37f64ae4e5f840113ed9c3d77cef527425aee7baaca1fb9aec413c01be6d",
+          "sha256": "77d5c01535294de771c0c3e7be3519bbb2118f6b73a05503bdfa53d8e680f05b",
+          "sha1": "5c7246977975bdb7ae6dcb4fc75bf8bc36106e17",
+          "md5": "827c3173eee2dfe015ff1f580b34b9fc"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "taglib-ohos-kotlin-0.1.0-SNAPSHOT-sources.jar",
+          "url": "taglib-ohos-0.1.0-SNAPSHOT-sources.jar",
+          "size": 35947,
+          "sha512": "07d9c00a72980591a48fcb50a1a517527053fec0818b0409058a57fcfba8f409e871cb1fbbc17dc137004e6bb0ce1d933cb8447ea147004c94c10516ed2ba16b",
+          "sha256": "1fcd33535100c95a735ca1ed9d6fc2d239d4473eab756046ed6d69e3ac10a19c",
+          "sha1": "3528c9b7899db466c1e925d417cf46810cdc3998",
+          "md5": "87043196a16cf97faf4ef36f1bd4e9e9"
+        }
+      ]
+    },
+    {
+      "name": "ohosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../taglib-ohos-ohosarm64/0.1.0-SNAPSHOT/taglib-ohos-ohosarm64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "taglib-ohos-ohosarm64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "ohosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../taglib-ohos-ohosarm64/0.1.0-SNAPSHOT/taglib-ohos-ohosarm64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "taglib-ohos-ohosarm64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    }
+  ]
+}

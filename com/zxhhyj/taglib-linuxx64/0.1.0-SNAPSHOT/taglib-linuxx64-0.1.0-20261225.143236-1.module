@@ -1,0 +1,95 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../taglib/0.1.0-SNAPSHOT/taglib-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "taglib",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "taglib-linuxX64Main-0.1.0-SNAPSHOT.klib",
+          "url": "taglib-linuxx64-0.1.0-SNAPSHOT.klib",
+          "size": 54436,
+          "sha512": "90613c5c72014f23c92cc7d0985988a2f2933995543b622376532a005e874f2a57d60067e89ffec62b9491cbde26403903490fd7b60f2d609306605f9d8e6036",
+          "sha256": "cc6c01ea5f9691965626a218f1da219d43b426fd5a8c57cae7c2896c5aeb06e3",
+          "sha1": "6be91be2f9e6b56ccee6648e357fdc567fa18e0b",
+          "md5": "b8588a712cdd6b098e64eed201c2dc5b"
+        },
+        {
+          "name": "taglib-linuxX64Cinterop-taglibbridgeMain-0.1.0-SNAPSHOT.klib",
+          "url": "taglib-linuxx64-0.1.0-SNAPSHOT-cinterop-taglibbridge.klib",
+          "size": 1109386,
+          "sha512": "09a845ff90a2191f405637bc3a25e1d81a3c66f339c7d56e2c1b1ec77cbc97aa0dcc1639c3e2c7968ae121e733e9d1876407254a3d79256d476142c9fdc73225",
+          "sha256": "0e6433c3224ee671148e91dcd7b242ac687330c072df690a81eb32ca4e26c773",
+          "sha1": "e76d72366016e5c8d228918bb4def9a5e814d258",
+          "md5": "af99a94452cd7469e1d7b26e26e4d5b4"
+        }
+      ]
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "taglib-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "taglib-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 43963,
+          "sha512": "3edc9ebcee1b7d8299c3d8c85c431f941f5ee6b8335298d9d197b3f79cda72f3c96f23d54eea75c975bdb13e51ee27b7546da73935f4bbd0695eec6d92ffcc3a",
+          "sha256": "23d362d98226cb86a49bd7d26f5b3a419388ac1e2ceedf11d99de110b9e6aeb1",
+          "sha1": "4fbd8f2790bb5d4e1311d0e818deae699bb46c10",
+          "md5": "54e30481df3b5edabce9fcfdbd5e2ccd"
+        }
+      ]
+    }
+  ]
+}
