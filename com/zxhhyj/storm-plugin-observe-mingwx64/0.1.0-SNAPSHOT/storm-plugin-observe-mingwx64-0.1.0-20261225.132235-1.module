@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-observe/0.1.0-SNAPSHOT/storm-plugin-observe-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-observe",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-observe-mingwX64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-plugin-observe-mingwx64-0.1.0-SNAPSHOT.klib",
+          "size": 17048,
+          "sha512": "b842ebc1e4ffc4ed93e3f9b76f936ecd1f3fe220269496c1d0c93d85727580dcef319dac7234f8c7d9f366265504a7e28983807d149f9beab412fa542f4da3b2",
+          "sha256": "71a3282b1cfc5fba94e10c094bc0dae01c18bfdd6daa8398ea0b61d933b3838b",
+          "sha1": "b1fba7430131016350ee7eed948979af5ca09e4a",
+          "md5": "89d359f1f18b83aff480c2a1b4db2e68"
+        }
+      ]
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-observe-mingwx64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-observe-mingwx64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 4676,
+          "sha512": "23bb6d09cca602cb6a2dbf832c4dd0db15e2fdf2739114454ce435dcbc01748863c795e35d41c62e2140e1338ee2718de3b8e0158fec06d6bbc2fd58d83ec474",
+          "sha256": "691b4a4194391c6b4e48aeec45519f719725c719a5a793d56a51b4da17c8167a",
+          "sha1": "db30d842a1443d66b1cfabfb3ce363de78addf40",
+          "md5": "3770e6beeb86cef4094af17d447065b3"
+        }
+      ]
+    }
+  ]
+}

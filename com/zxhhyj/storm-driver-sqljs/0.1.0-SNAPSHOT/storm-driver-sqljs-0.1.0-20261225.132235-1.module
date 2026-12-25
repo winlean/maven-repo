@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "storm-driver-sqljs",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-driver-sqlite",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-sqljs-metadata-0.1.0-SNAPSHOT.jar",
+          "url": "storm-driver-sqljs-0.1.0-SNAPSHOT.jar",
+          "size": 649,
+          "sha512": "69b9596f85720599aea442fc4c1989943b8b973c697ad3847bfc45175d406b2c13f97c853d710c6d50d6ca8792d5231b9add10ddef878853ad5592476494079d",
+          "sha256": "c335ff94e2a7179bcbaa1867c423ff345695cebe5f10fc06645632873125c34e",
+          "sha1": "4797d65c43b8b462cc0137f7ac5f2af468d05dea",
+          "md5": "2ddf114a5190c0f2e6af5ae2e1c8586a"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "storm-driver-sqljs-kotlin-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-driver-sqljs-0.1.0-SNAPSHOT-sources.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../storm-driver-sqljs-wasm-js/0.1.0-SNAPSHOT/storm-driver-sqljs-wasm-js-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-driver-sqljs-wasm-js",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../storm-driver-sqljs-wasm-js/0.1.0-SNAPSHOT/storm-driver-sqljs-wasm-js-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-driver-sqljs-wasm-js",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../storm-driver-sqljs-wasm-js/0.1.0-SNAPSHOT/storm-driver-sqljs-wasm-js-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-driver-sqljs-wasm-js",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    }
+  ]
+}

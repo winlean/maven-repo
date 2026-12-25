@@ -1,0 +1,285 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-logging",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-logging-metadata-0.1.0-SNAPSHOT.jar",
+          "url": "storm-plugin-logging-0.1.0-SNAPSHOT.jar",
+          "size": 3012,
+          "sha512": "95fd119b9ae8ff9e2e8445c71a2d2a42437b0e4a1f5d3aba9d4afd2cac74be9c1f1cd03d88947322d630dd6abec19dbf01c7de8cb87b9860a50559adddb468ce",
+          "sha256": "2577d7a04c11e756ffa887be92a69c5f2ab6d5fb726263a90ad2575ea9d0c5be",
+          "sha1": "311a281cad20d689131f5d7dab4f708c9db900ab",
+          "md5": "c39241c469a050a40d974812d0145787"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-logging-kotlin-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-logging-0.1.0-SNAPSHOT-sources.jar",
+          "size": 2979,
+          "sha512": "abf85d13e346b28eefe61f99c8292fbbb54ef7ae932c97e5a3fa5cec91e7488b52705eb1a27c523d0b4c4206a7acc3f3a3fbcb809bd72e58b27094a027700e64",
+          "sha256": "f6930c549f15fdb57f8e5f80eb0709de3b93706beed7b4e176230de45087e846",
+          "sha1": "85cdd3240a8360646f6336f3a76b2a51248aed60",
+          "md5": "0e8c9417d966098dd5efb0f4878d1646"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-logging-android/0.1.0-SNAPSHOT/storm-plugin-logging-android-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-logging-android",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-logging-android/0.1.0-SNAPSHOT/storm-plugin-logging-android-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-logging-android",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-logging-android/0.1.0-SNAPSHOT/storm-plugin-logging-android-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-logging-android",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-logging-jvm/0.1.0-SNAPSHOT/storm-plugin-logging-jvm-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-logging-jvm",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-logging-jvm/0.1.0-SNAPSHOT/storm-plugin-logging-jvm-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-logging-jvm",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-logging-jvm/0.1.0-SNAPSHOT/storm-plugin-logging-jvm-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-logging-jvm",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-logging-linuxarm64/0.1.0-SNAPSHOT/storm-plugin-logging-linuxarm64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-logging-linuxarm64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-logging-linuxarm64/0.1.0-SNAPSHOT/storm-plugin-logging-linuxarm64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-logging-linuxarm64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-logging-linuxx64/0.1.0-SNAPSHOT/storm-plugin-logging-linuxx64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-logging-linuxx64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-logging-linuxx64/0.1.0-SNAPSHOT/storm-plugin-logging-linuxx64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-logging-linuxx64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-logging-mingwx64/0.1.0-SNAPSHOT/storm-plugin-logging-mingwx64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-logging-mingwx64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-logging-mingwx64/0.1.0-SNAPSHOT/storm-plugin-logging-mingwx64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-logging-mingwx64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-driver-sqlx4k/0.1.0-SNAPSHOT/storm-driver-sqlx4k-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-driver-sqlx4k",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "io.github.smyrgeorge",
+          "module": "sqlx4k",
+          "version": {
+            "requires": "1.18.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-sqlx4k-linuxArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-driver-sqlx4k-linuxarm64-0.1.0-SNAPSHOT.klib",
+          "size": 34391,
+          "sha512": "f51c9731d8a3028820477440d881b2c00a38b5f425e2f2dc8e5f7edd671a55c00e56e582234f3c74c1293894d6b738c7fa656087dda649f84251a6a156cdd05c",
+          "sha256": "1dbe510c626ccef47bc1615dc6152c74f5426fc9c1ac580c1e23f00543633554",
+          "sha1": "cbf4b349f1c427cb0f8395961abf9941f64f743f",
+          "md5": "2fefe0fa2df692d78386c19619dfbbdd"
+        }
+      ]
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-driver-sqlx4k-linuxarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-driver-sqlx4k-linuxarm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 7485,
+          "sha512": "5ab611c168afa08080ec5e4020f05b5be5c20c9ece0b07598ff31aaba07608b3a74fdbe8c6c976f610f0cda1ab1b1b267b9c88e0b833ec0fdda3d9c9b16c529e",
+          "sha256": "46392be6881d92b464293a7153aad5b0e8e50ae34b607bd7c1e78e80db9c503b",
+          "sha1": "a100b2ab57d16af3938256c7432c7ad266473065",
+          "md5": "78e6355fd628f26fb5906e8e8217184e"
+        }
+      ]
+    }
+  ]
+}

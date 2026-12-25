@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-driver-androidx-sqlite/0.1.0-SNAPSHOT/storm-driver-androidx-sqlite-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-driver-androidx-sqlite",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-driver-sqlite",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite",
+          "version": {
+            "requires": "2.7.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-androidx-sqlite-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "storm-driver-androidx-sqlite-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 8370,
+          "sha512": "2d0f408371ac9e7b3c78288d5ecd2fbe9e8897535577cd0fdb324b19b9a9e902971d9d7031e194ab63da06413b993f6e4b52dd36a5d5f0f182ef68617122ac36",
+          "sha256": "24af3670506fac4700f5c80dd9fdbb00f2049c9d782f9241f14b16e165d7fd06",
+          "sha1": "3564b5812c858a2cc44e0f6116ba338ecf104a5a",
+          "md5": "9f4bbeb2ac9d988ea17163981ea658fa"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-driver-sqlite",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "androidx.sqlite",
+          "module": "sqlite",
+          "version": {
+            "requires": "2.7.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-androidx-sqlite-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "storm-driver-androidx-sqlite-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 8370,
+          "sha512": "2d0f408371ac9e7b3c78288d5ecd2fbe9e8897535577cd0fdb324b19b9a9e902971d9d7031e194ab63da06413b993f6e4b52dd36a5d5f0f182ef68617122ac36",
+          "sha256": "24af3670506fac4700f5c80dd9fdbb00f2049c9d782f9241f14b16e165d7fd06",
+          "sha1": "3564b5812c858a2cc44e0f6116ba338ecf104a5a",
+          "md5": "9f4bbeb2ac9d988ea17163981ea658fa"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "storm-driver-androidx-sqlite-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-driver-androidx-sqlite-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "size": 4341,
+          "sha512": "809f656acc7f782c47630396d13c70ac52deb9a95f809e28daf223af7055fee17d45feb2c32eb8bc125525390c90838f9c5967a6cb6b82da3a6b9776f5a992f1",
+          "sha256": "f5a40390f2712382e5fc6e4a5102abe498924cd91673953ea0e1e191d15f54e1",
+          "sha1": "e243113782ad298941522aaf26ff8b45d3c3953d",
+          "md5": "0bd16e979bd620c705e1ee2ab5aaeaf9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-migrations/0.1.0-SNAPSHOT/storm-plugin-migrations-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-migrations",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-migrations-linuxArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-plugin-migrations-linuxarm64-0.1.0-SNAPSHOT.klib",
+          "size": 12292,
+          "sha512": "643ea7eb6ef8848cb9bee1065a2947dfdcd7aedcf50986c074dc0e7977d71a11ffe39dcd775e783c36daba1e630febf3df12ed4c18e983ea9d933afb8ea2d015",
+          "sha256": "b4caf0e38e29c45e2a2c3e066e3bb27ff0e13e87035c1d3b21494234c9b762b6",
+          "sha1": "a72bf9944a8126738e4a4829708b1bb068483ecf",
+          "md5": "f3b5a9589e26716f42adadbdffe2be1b"
+        }
+      ]
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-migrations-linuxarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-migrations-linuxarm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 2862,
+          "sha512": "9a5827b10fd7082c838b45b0e13b30e121b849d33547cab1b9913300f3ef52ab761f80ab5bdd3a43c859aac6e6ec49d3244fd43744225e73e27f55720e092027",
+          "sha256": "cfab5d0d737d6a7045cd2160426c5999c6bd3e699014f6b79daa676fb9f020ad",
+          "sha1": "3f21e3bb1ecda8da6c2d8c36283d4a5cab9792e2",
+          "md5": "51406731f51b3245b7d5f61e5ec959b9"
+        }
+      ]
+    }
+  ]
+}

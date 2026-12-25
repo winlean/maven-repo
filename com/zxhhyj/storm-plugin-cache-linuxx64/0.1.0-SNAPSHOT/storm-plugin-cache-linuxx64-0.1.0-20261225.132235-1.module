@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-cache/0.1.0-SNAPSHOT/storm-plugin-cache-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-cache",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-cache-linuxX64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-plugin-cache-linuxx64-0.1.0-SNAPSHOT.klib",
+          "size": 18690,
+          "sha512": "f7c6f22aec82acbe6ed5185b7268b69ac2aa02a12440ec04ebc883c0e1598d6100eae4554e630d039ab4bd8d2b9b16c80f44aff5d345435fcb5a4102558e2968",
+          "sha256": "512660d622bdedb52e11ca0733f2723f999a5aff3d092654d04bc2a2fcd8b7be",
+          "sha1": "fd9149da6b7c867242230f92f42deacb943f29a0",
+          "md5": "ffc8563f83d00dd0330811bc8f78af59"
+        }
+      ]
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-cache-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-cache-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 3891,
+          "sha512": "c472920d1b3070523398d21615a39e1d580de7a57bf800514ed7f62f353f03f07ca51a41c0c9468480f9f691c7f545bd5bff37bd8d8484cd9d56a74c28a644e1",
+          "sha256": "daa8d06b53155edfa85373e3f52d6be792480da812d2f71f00d0f8400f2e8276",
+          "sha1": "1b234efce60269f519ff5d1889794867e2106671",
+          "md5": "ca21eda65711c6d7395f89fc7e9e4890"
+        }
+      ]
+    }
+  ]
+}

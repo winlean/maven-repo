@@ -1,0 +1,143 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-entity/0.1.0-SNAPSHOT/storm-plugin-entity-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-entity",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-entity.aar",
+          "url": "storm-plugin-entity-android-0.1.0-SNAPSHOT.aar",
+          "size": 60085,
+          "sha512": "1fb4b499a19c12a396e28566e56f14f4f580899150d3881c5bec0a74c9d6aa00492a9ff494d31d051d35696ec53b3b19acc7e1598560ef9b51a917a39bba738a",
+          "sha256": "c7761eca96e1de10e8b53446655eee7a680862ce89cf641a686a0907109c83ff",
+          "sha1": "e79e69b8867a82caea5be5ea241dc26a98db39a2",
+          "md5": "45288a4d19db5661384b63afe208688e"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect"
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-entity.aar",
+          "url": "storm-plugin-entity-android-0.1.0-SNAPSHOT.aar",
+          "size": 60085,
+          "sha512": "1fb4b499a19c12a396e28566e56f14f4f580899150d3881c5bec0a74c9d6aa00492a9ff494d31d051d35696ec53b3b19acc7e1598560ef9b51a917a39bba738a",
+          "sha256": "c7761eca96e1de10e8b53446655eee7a680862ce89cf641a686a0907109c83ff",
+          "sha1": "e79e69b8867a82caea5be5ea241dc26a98db39a2",
+          "md5": "45288a4d19db5661384b63afe208688e"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-entity-android-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-entity-android-0.1.0-SNAPSHOT-sources.jar",
+          "size": 10657,
+          "sha512": "1c6b992b11aca2ccbc89a3967b1333064d5bc88396c0d67f4d46197f9bda517460758933d52197bb2b1743ce44175980aec4ee88357f4123172bfbc5429ed46a",
+          "sha256": "dc736df11fac85d1f4cb00d1fe6bc608f9ed520b48c44ce892c19cbe1ae9a8b2",
+          "sha1": "00a05fa63326f75a1f12048f0ff1c62ac4d37204",
+          "md5": "4f8ec5369c47a89daba5459a828a02c0"
+        }
+      ]
+    }
+  ]
+}

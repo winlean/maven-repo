@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-core/0.1.0-SNAPSHOT/storm-core-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-core",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-core-mingwX64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-core-mingwx64-0.1.0-SNAPSHOT.klib",
+          "size": 581714,
+          "sha512": "a19dc67f8437e9c24b21605643183128ce90484122aa9bacd3dd90996bf2f995e29208634906cf44edbde19fe8d2644ef2c15fc2e820a148c6da96d549284326",
+          "sha256": "b71ff75ec19ed548bb61359e62eedc772da983bd02003eced8470ebd23260ba6",
+          "sha1": "0ebf524db545a50eaf6fe9d5f9e3826c76ff7972",
+          "md5": "aacf406cfd208261c8c014878de9fda5"
+        }
+      ]
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-core-mingwx64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-core-mingwx64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 150352,
+          "sha512": "64658bbdea3282bdec0c8437de8418a1eea94888e2f087e035cc13791ac943c02722ec1f4eda9b54fab1800907624a565539371a54938fd3057bcaed83e69726",
+          "sha256": "4a699e136eac8fd970ffb048af806ca02cbe8d000776d74f04d041840b27eeab",
+          "sha1": "635740da5d79b654c1cbcf44bf7f1872ce8156cd",
+          "md5": "1439936101707ff1b7fd14d8538db4a9"
+        }
+      ]
+    }
+  ]
+}

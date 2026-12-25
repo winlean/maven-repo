@@ -1,0 +1,285 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-retry",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-retry-metadata-0.1.0-SNAPSHOT.jar",
+          "url": "storm-plugin-retry-0.1.0-SNAPSHOT.jar",
+          "size": 2555,
+          "sha512": "103a59fba770f1807655c41140f3418cdfb6af7b620c1fa47934f90efcb4cac92f96e03d4f09734f16e6649ed898e916989b70b4c210cf8e7030c785d96fe188",
+          "sha256": "e4e9911cabb6d9d8650e97b005caae69b8023b676c530d3a266de2f3ee4f99ad",
+          "sha1": "ab1b6d5790b9e06bc346f70ce0498cb643433f9d",
+          "md5": "70de295ef7b88211a2370798665951fe"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-retry-kotlin-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-retry-0.1.0-SNAPSHOT-sources.jar",
+          "size": 2319,
+          "sha512": "6782a7b7d09ddf138bedc6a5d18bab0b89791b7792759f849779b5e603905e66f8da449a991c46c6254d47af0b2bbf4d8271ce3293e6e9f3312f01743beb1fd4",
+          "sha256": "cfdcafa8cd077e39539b34797220f432b74a3f022dfc42910df16172242d2811",
+          "sha1": "9bfe91515d461b79efe324146a87125134c2e5ef",
+          "md5": "fb73dea95198568a9a46a66b4fab2742"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-retry-android/0.1.0-SNAPSHOT/storm-plugin-retry-android-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-retry-android",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-retry-android/0.1.0-SNAPSHOT/storm-plugin-retry-android-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-retry-android",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-retry-android/0.1.0-SNAPSHOT/storm-plugin-retry-android-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-retry-android",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-retry-jvm/0.1.0-SNAPSHOT/storm-plugin-retry-jvm-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-retry-jvm",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-retry-jvm/0.1.0-SNAPSHOT/storm-plugin-retry-jvm-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-retry-jvm",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-retry-jvm/0.1.0-SNAPSHOT/storm-plugin-retry-jvm-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-retry-jvm",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-retry-linuxarm64/0.1.0-SNAPSHOT/storm-plugin-retry-linuxarm64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-retry-linuxarm64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-retry-linuxarm64/0.1.0-SNAPSHOT/storm-plugin-retry-linuxarm64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-retry-linuxarm64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-retry-linuxx64/0.1.0-SNAPSHOT/storm-plugin-retry-linuxx64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-retry-linuxx64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-retry-linuxx64/0.1.0-SNAPSHOT/storm-plugin-retry-linuxx64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-retry-linuxx64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-retry-mingwx64/0.1.0-SNAPSHOT/storm-plugin-retry-mingwx64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-retry-mingwx64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../storm-plugin-retry-mingwx64/0.1.0-SNAPSHOT/storm-plugin-retry-mingwx64-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "storm-plugin-retry-mingwx64",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    }
+  ]
+}

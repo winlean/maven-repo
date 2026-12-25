@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-metrics-ohos/0.1.0-SNAPSHOT/storm-plugin-metrics-ohos-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-metrics-ohos",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "ohosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client-ohos",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0-0.1.0-07"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21-0.2.0-01"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-metrics-ohos-ohosArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-plugin-metrics-ohos-ohosarm64-0.1.0-SNAPSHOT.klib",
+          "size": 14258,
+          "sha512": "fac369ac43323c3c28aa802f4c99c7a85042d36af3e6d19ac97353b580d0f9fb6256e3aca9d8b0b8df2240475765af86e04f182fe3163683ccad6fb9dc872deb",
+          "sha256": "3d21405aae90ce279ddbe440890a35eba24bd587169da333c2ff67c30bb8280b",
+          "sha1": "9f0e060e22be99601c442b7d6e03ea418c5879e0",
+          "md5": "443e856b649aafc6ec41ea33f0fc0c68"
+        }
+      ]
+    },
+    {
+      "name": "ohosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-metrics-ohos-ohosarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-metrics-ohos-ohosarm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 3187,
+          "sha512": "736b0cc2d7a84e78b82a0152601c7f2d319a6d8ac95c51163fbccfa01383ee067b9fa07b8eef0f83cd335482a561e5ba2bd116aebc40d9e9a0e7ebd1df02689c",
+          "sha256": "888c61f4dc1fe666db0549da9e782d5797ee35a5ffa72f2746492e7db35a994c",
+          "sha1": "535cb3fbb0960d45c77643a9d4dba355e2677681",
+          "md5": "b5c020189cfba6625c8c32c2a5696d87"
+        }
+      ]
+    }
+  ]
+}

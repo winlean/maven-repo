@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-metrics/0.1.0-SNAPSHOT/storm-plugin-metrics-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-metrics",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-metrics-linuxArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-plugin-metrics-linuxarm64-0.1.0-SNAPSHOT.klib",
+          "size": 14241,
+          "sha512": "3b851282b862bdd405e0163c38fbf386f7838e2bdfa045ac4c3e172a13575ba2679df1db238e544793c6478843f4126531fdf8e04f6db96989b2f024befeb87b",
+          "sha256": "8d2bec026cb31892573f583523fd964b057d6c4d12ad68b1fa0c297287f56c9f",
+          "sha1": "3127277fbc39b273062bb29f92611c192c84c485",
+          "md5": "b7d7ae00ab34cc4007a1597bcdbd2625"
+        }
+      ]
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-metrics-linuxarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-metrics-linuxarm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 3187,
+          "sha512": "736b0cc2d7a84e78b82a0152601c7f2d319a6d8ac95c51163fbccfa01383ee067b9fa07b8eef0f83cd335482a561e5ba2bd116aebc40d9e9a0e7ebd1df02689c",
+          "sha256": "888c61f4dc1fe666db0549da9e782d5797ee35a5ffa72f2746492e7db35a994c",
+          "sha1": "535cb3fbb0960d45c77643a9d4dba355e2677681",
+          "md5": "b5c020189cfba6625c8c32c2a5696d87"
+        }
+      ]
+    }
+  ]
+}

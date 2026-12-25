@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-cache/0.1.0-SNAPSHOT/storm-plugin-cache-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-cache",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-cache-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "storm-plugin-cache-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 21067,
+          "sha512": "c477348cb670f493d88de1dec2e65def3c55c80a1ac2f68fd42574f122cbbff9fd5a7525be1692f888de964f7f807b72703979ad0678a28c970f76f403f361dc",
+          "sha256": "c1557b448283cba70edeae3f2ddf639b531a39f0c917056a0404e71405d66946",
+          "sha1": "ffec7d0a1e1173dae18d637ec69999e8203c7f13",
+          "md5": "b2960c7a653a47f38ad030f05ff70683"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-cache-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "storm-plugin-cache-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 21067,
+          "sha512": "c477348cb670f493d88de1dec2e65def3c55c80a1ac2f68fd42574f122cbbff9fd5a7525be1692f888de964f7f807b72703979ad0678a28c970f76f403f361dc",
+          "sha256": "c1557b448283cba70edeae3f2ddf639b531a39f0c917056a0404e71405d66946",
+          "sha1": "ffec7d0a1e1173dae18d637ec69999e8203c7f13",
+          "md5": "b2960c7a653a47f38ad030f05ff70683"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-cache-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-cache-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "size": 3891,
+          "sha512": "c472920d1b3070523398d21615a39e1d580de7a57bf800514ed7f62f353f03f07ca51a41c0c9468480f9f691c7f545bd5bff37bd8d8484cd9d56a74c28a644e1",
+          "sha256": "daa8d06b53155edfa85373e3f52d6be792480da812d2f71f00d0f8400f2e8276",
+          "sha1": "1b234efce60269f519ff5d1889794867e2106671",
+          "md5": "ca21eda65711c6d7395f89fc7e9e4890"
+        }
+      ]
+    }
+  ]
+}

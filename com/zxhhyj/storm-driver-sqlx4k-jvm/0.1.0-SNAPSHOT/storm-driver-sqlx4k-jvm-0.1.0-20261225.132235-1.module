@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-driver-sqlx4k/0.1.0-SNAPSHOT/storm-driver-sqlx4k-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-driver-sqlx4k",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "io.github.smyrgeorge",
+          "module": "sqlx4k",
+          "version": {
+            "requires": "1.18.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-sqlx4k-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "storm-driver-sqlx4k-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 74283,
+          "sha512": "d16cdf4ff59890e82099d298250522accf1609b4dec1f427eb59189fc771e7a9f16e1867dbef80d57cd33f38b2446c742bbf7fb3d595078df3ae0548993b4097",
+          "sha256": "dd7d5b499690515b789f3e8ad800bf19cd49c252decf4788fdb146bd3566fdef",
+          "sha1": "e39e8ac819629c522291a6a0fa9afab483fc1a79",
+          "md5": "e70df61713c0fc82174b4bfb3c2113f6"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "io.github.smyrgeorge",
+          "module": "sqlx4k",
+          "version": {
+            "requires": "1.18.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-sqlx4k-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "storm-driver-sqlx4k-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 74283,
+          "sha512": "d16cdf4ff59890e82099d298250522accf1609b4dec1f427eb59189fc771e7a9f16e1867dbef80d57cd33f38b2446c742bbf7fb3d595078df3ae0548993b4097",
+          "sha256": "dd7d5b499690515b789f3e8ad800bf19cd49c252decf4788fdb146bd3566fdef",
+          "sha1": "e39e8ac819629c522291a6a0fa9afab483fc1a79",
+          "md5": "e70df61713c0fc82174b4bfb3c2113f6"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "storm-driver-sqlx4k-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-driver-sqlx4k-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "size": 7485,
+          "sha512": "5ab611c168afa08080ec5e4020f05b5be5c20c9ece0b07598ff31aaba07608b3a74fdbe8c6c976f610f0cda1ab1b1b267b9c88e0b833ec0fdda3d9c9b16c529e",
+          "sha256": "46392be6881d92b464293a7153aad5b0e8e50ae34b607bd7c1e78e80db9c503b",
+          "sha1": "a100b2ab57d16af3938256c7432c7ad266473065",
+          "md5": "78e6355fd628f26fb5906e8e8217184e"
+        }
+      ]
+    }
+  ]
+}

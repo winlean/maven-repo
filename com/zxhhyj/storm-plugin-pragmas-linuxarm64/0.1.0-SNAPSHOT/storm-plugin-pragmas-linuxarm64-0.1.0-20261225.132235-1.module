@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-pragmas/0.1.0-SNAPSHOT/storm-plugin-pragmas-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-pragmas",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-pragmas-linuxArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-plugin-pragmas-linuxarm64-0.1.0-SNAPSHOT.klib",
+          "size": 12513,
+          "sha512": "3643de3c4bdf9b531492621d97e28bd9cbd86139c081ae3e7980facf72d83c8136f5bfb2f2aa71b80d24ebd10743e8203e44f3f764eb9d7081afffc61b7f3aee",
+          "sha256": "8a26f7e3542733535fc2076ffca17b6bbaefd6fe057e42bec1b99ecd48c1166c",
+          "sha1": "98f89ef122cd4c3c75debf5210b381955ed7b281",
+          "md5": "c94613e62c079bc1edff0f79c585f106"
+        }
+      ]
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-pragmas-linuxarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-pragmas-linuxarm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 2880,
+          "sha512": "329627662c17096cb53064b48cfe4763cf4cf131adf5060044e41b78f33304a2496f0338b07ba7923fc9bc9d3b736b012db40ee5ffa73f879f00329c730b4e52",
+          "sha256": "e729c8bfd3eaa6b6419ee8bb8ca98c637a53a4c574c35fb94b5d75288874e6fb",
+          "sha1": "3ffd2428ca4a6ed13e23fc87924d3823d11b24bd",
+          "md5": "78e35a54f2c7e603d293dd0cb7b7c14a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-retry/0.1.0-SNAPSHOT/storm-plugin-retry-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-retry",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-retry.aar",
+          "url": "storm-plugin-retry-android-0.1.0-SNAPSHOT.aar",
+          "size": 6118,
+          "sha512": "98af11e7094b1e723acad8c1d4a5cf966f688c819d7573d321f47006b6be9f81feec08442d353de4ff14108a3d852f762feb5175f68c7c48f2ce1d20c12d6d1d",
+          "sha256": "3af4892ac5379dcfe728afebc50dae3d48037ea51ff02844f66dc9f8642f39bd",
+          "sha1": "1c321c6a2a613f3e62797ca9d3c38c14a74693a1",
+          "md5": "25de39e2029bd112add5c0dda5523053"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-retry.aar",
+          "url": "storm-plugin-retry-android-0.1.0-SNAPSHOT.aar",
+          "size": 6118,
+          "sha512": "98af11e7094b1e723acad8c1d4a5cf966f688c819d7573d321f47006b6be9f81feec08442d353de4ff14108a3d852f762feb5175f68c7c48f2ce1d20c12d6d1d",
+          "sha256": "3af4892ac5379dcfe728afebc50dae3d48037ea51ff02844f66dc9f8642f39bd",
+          "sha1": "1c321c6a2a613f3e62797ca9d3c38c14a74693a1",
+          "md5": "25de39e2029bd112add5c0dda5523053"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-retry-android-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-retry-android-0.1.0-SNAPSHOT-sources.jar",
+          "size": 2319,
+          "sha512": "6782a7b7d09ddf138bedc6a5d18bab0b89791b7792759f849779b5e603905e66f8da449a991c46c6254d47af0b2bbf4d8271ce3293e6e9f3312f01743beb1fd4",
+          "sha256": "cfdcafa8cd077e39539b34797220f432b74a3f022dfc42910df16172242d2811",
+          "sha1": "9bfe91515d461b79efe324146a87125134c2e5ef",
+          "md5": "fb73dea95198568a9a46a66b4fab2742"
+        }
+      ]
+    }
+  ]
+}

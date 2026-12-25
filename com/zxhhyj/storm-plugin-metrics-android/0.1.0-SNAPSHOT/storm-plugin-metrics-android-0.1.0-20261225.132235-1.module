@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-metrics/0.1.0-SNAPSHOT/storm-plugin-metrics-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-metrics",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-metrics.aar",
+          "url": "storm-plugin-metrics-android-0.1.0-SNAPSHOT.aar",
+          "size": 12824,
+          "sha512": "ed75091492e55e63aafd54b96c9121c9abcea44d8f3b2ae62a0743f5e9b6c9efb2e36cfbb8fd268dac20d2f67b607740d10e6df92e2807bac4f4f3355c08e0de",
+          "sha256": "202d82f5a6e686c148b3f27340ec159ad5a957d13c543697091bb09d70dad3d4",
+          "sha1": "2e81adfc381c142f74e2d5f8afa55b2b699ff12c",
+          "md5": "60048c1774b2ac8094e9ea8126082c80"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-metrics.aar",
+          "url": "storm-plugin-metrics-android-0.1.0-SNAPSHOT.aar",
+          "size": 12824,
+          "sha512": "ed75091492e55e63aafd54b96c9121c9abcea44d8f3b2ae62a0743f5e9b6c9efb2e36cfbb8fd268dac20d2f67b607740d10e6df92e2807bac4f4f3355c08e0de",
+          "sha256": "202d82f5a6e686c148b3f27340ec159ad5a957d13c543697091bb09d70dad3d4",
+          "sha1": "2e81adfc381c142f74e2d5f8afa55b2b699ff12c",
+          "md5": "60048c1774b2ac8094e9ea8126082c80"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-metrics-android-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-metrics-android-0.1.0-SNAPSHOT-sources.jar",
+          "size": 3187,
+          "sha512": "736b0cc2d7a84e78b82a0152601c7f2d319a6d8ac95c51163fbccfa01383ee067b9fa07b8eef0f83cd335482a561e5ba2bd116aebc40d9e9a0e7ebd1df02689c",
+          "sha256": "888c61f4dc1fe666db0549da9e782d5797ee35a5ffa72f2746492e7db35a994c",
+          "sha1": "535cb3fbb0960d45c77643a9d4dba355e2677681",
+          "md5": "b5c020189cfba6625c8c32c2a5696d87"
+        }
+      ]
+    }
+  ]
+}

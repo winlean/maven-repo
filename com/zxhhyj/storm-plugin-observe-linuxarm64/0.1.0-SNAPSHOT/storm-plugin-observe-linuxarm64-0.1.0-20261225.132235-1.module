@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-observe/0.1.0-SNAPSHOT/storm-plugin-observe-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-observe",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-observe-linuxArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-plugin-observe-linuxarm64-0.1.0-SNAPSHOT.klib",
+          "size": 17060,
+          "sha512": "a5a0dcdb0c4d1de9032a076157ad28155885f0b7de49d72c2e5ebc1003dc87c4781bff943f7d49f458d18cae5f9eacb29be3ae32da30511c159e571526872326",
+          "sha256": "c4a42de83fc7a45a075280b8b3c87d9e65d017c01f9915afebcbfd3f23dc88bb",
+          "sha1": "fba743ab1a298e6d4725269f87e33804b8bc12ec",
+          "md5": "8e03938dc1e7db7aff4cc5c3990fbaf5"
+        }
+      ]
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-observe-linuxarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-observe-linuxarm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 4676,
+          "sha512": "23bb6d09cca602cb6a2dbf832c4dd0db15e2fdf2739114454ce435dcbc01748863c795e35d41c62e2140e1338ee2718de3b8e0158fec06d6bbc2fd58d83ec474",
+          "sha256": "691b4a4194391c6b4e48aeec45519f719725c719a5a793d56a51b4da17c8167a",
+          "sha1": "db30d842a1443d66b1cfabfb3ce363de78addf40",
+          "md5": "3770e6beeb86cef4094af17d447065b3"
+        }
+      ]
+    }
+  ]
+}

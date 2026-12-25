@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-logging/0.1.0-SNAPSHOT/storm-plugin-logging-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-logging",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-logging-linuxX64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-plugin-logging-linuxx64-0.1.0-SNAPSHOT.klib",
+          "size": 14184,
+          "sha512": "6e788ade1344d8073192a9afd7a6533169e4c58c6077fa1511c56477abb62ee4208d8cf628d9ce6858cce0875ecc238843dea8450a9226baba5f148465a777f3",
+          "sha256": "bac954a66b234e4f537d62345b3e02b92fcc592af91062f43a102fea7f2dc9ff",
+          "sha1": "a20c162e6097059492336c7d4bab32f6ed21f6f6",
+          "md5": "c14c548c51c3ed26ef2736b24a4f4e79"
+        }
+      ]
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-logging-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-logging-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 2979,
+          "sha512": "abf85d13e346b28eefe61f99c8292fbbb54ef7ae932c97e5a3fa5cec91e7488b52705eb1a27c523d0b4c4206a7acc3f3a3fbcb809bd72e58b27094a027700e64",
+          "sha256": "f6930c549f15fdb57f8e5f80eb0709de3b93706beed7b4e176230de45087e846",
+          "sha1": "85cdd3240a8360646f6336f3a76b2a51248aed60",
+          "md5": "0e8c9417d966098dd5efb0f4878d1646"
+        }
+      ]
+    }
+  ]
+}

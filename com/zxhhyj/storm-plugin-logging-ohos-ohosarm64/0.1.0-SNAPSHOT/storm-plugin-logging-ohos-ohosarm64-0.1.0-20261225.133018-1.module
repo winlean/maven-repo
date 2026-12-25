@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-logging-ohos/0.1.0-SNAPSHOT/storm-plugin-logging-ohos-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-logging-ohos",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "ohosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client-ohos",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0-0.1.0-07"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21-0.2.0-01"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-logging-ohos-ohosArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-plugin-logging-ohos-ohosarm64-0.1.0-SNAPSHOT.klib",
+          "size": 14213,
+          "sha512": "d5d07271060d5dfeec5f51a4a83f0b0fe20876f03b9446fc16929fdff02aca04b67ee9f892e0669ea2b36451c9903a245a03f33bc96699841cff8efa19d019db",
+          "sha256": "3b03f2db4be755dc7d4b9bae2afb55783d6da16468af773b581065b14e0ef06d",
+          "sha1": "5d4d112da6bd879f11edda1d807926a1499af0f1",
+          "md5": "7978d53bf0f4e00e04f97b8c9dbf2068"
+        }
+      ]
+    },
+    {
+      "name": "ohosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-logging-ohos-ohosarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-logging-ohos-ohosarm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 2979,
+          "sha512": "abf85d13e346b28eefe61f99c8292fbbb54ef7ae932c97e5a3fa5cec91e7488b52705eb1a27c523d0b4c4206a7acc3f3a3fbcb809bd72e58b27094a027700e64",
+          "sha256": "f6930c549f15fdb57f8e5f80eb0709de3b93706beed7b4e176230de45087e846",
+          "sha1": "85cdd3240a8360646f6336f3a76b2a51248aed60",
+          "md5": "0e8c9417d966098dd5efb0f4878d1646"
+        }
+      ]
+    }
+  ]
+}

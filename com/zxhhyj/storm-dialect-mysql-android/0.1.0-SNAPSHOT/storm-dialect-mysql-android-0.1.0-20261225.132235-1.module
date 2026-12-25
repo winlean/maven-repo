@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-dialect-mysql/0.1.0-SNAPSHOT/storm-dialect-mysql-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-dialect-mysql",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-dialect-mysql.aar",
+          "url": "storm-dialect-mysql-android-0.1.0-SNAPSHOT.aar",
+          "size": 9320,
+          "sha512": "598c7570fdbfbac279c1d63b85d02414d4bff4767be6821f31db05c1e21d03a82c7a65dc8189710bc31c97dc77a5dfda856efe3d1667cf3e0aef07ae3d130f03",
+          "sha256": "bc8610141af0a2e40d17458317deb242f356e93071f1524014330b9e7dcea437",
+          "sha1": "bd461d2e766c6b97da3c922152d580fdb402af66",
+          "md5": "3fb7a7cebd0c8d075a7261b0b8fc4944"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-dialect-mysql.aar",
+          "url": "storm-dialect-mysql-android-0.1.0-SNAPSHOT.aar",
+          "size": 9320,
+          "sha512": "598c7570fdbfbac279c1d63b85d02414d4bff4767be6821f31db05c1e21d03a82c7a65dc8189710bc31c97dc77a5dfda856efe3d1667cf3e0aef07ae3d130f03",
+          "sha256": "bc8610141af0a2e40d17458317deb242f356e93071f1524014330b9e7dcea437",
+          "sha1": "bd461d2e766c6b97da3c922152d580fdb402af66",
+          "md5": "3fb7a7cebd0c8d075a7261b0b8fc4944"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "storm-dialect-mysql-android-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-dialect-mysql-android-0.1.0-SNAPSHOT-sources.jar",
+          "size": 5330,
+          "sha512": "6c3fd6f7fc5484c9e74835181b06b31fa58f18777d6ecf92b633bc08abcbf5581c93b6e68316774bbedf87382987acec7a030c7f4cefdcd40eee56e043fe4ccc",
+          "sha256": "f71240d6103f124ae84a03f1c0f5f532ef140e8cf85a07e98e2b5f4550ddf81d",
+          "sha1": "5e8da321d1402e3cb6941a52db18cf76873372db",
+          "md5": "4685c4791fc1eb6d1c645f6dbb1aa4e7"
+        }
+      ]
+    }
+  ]
+}

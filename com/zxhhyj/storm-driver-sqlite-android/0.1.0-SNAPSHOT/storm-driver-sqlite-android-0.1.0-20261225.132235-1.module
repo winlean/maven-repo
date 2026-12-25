@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-driver-sqlite/0.1.0-SNAPSHOT/storm-driver-sqlite-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-driver-sqlite",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-sqlite.aar",
+          "url": "storm-driver-sqlite-android-0.1.0-SNAPSHOT.aar",
+          "size": 116308,
+          "sha512": "73d0fcda849fada9e2620da6d08d08acf8d864af005a232b1616f55c40c5fdd37ae39a42665c5f69c50af18de48c9661dff52d17c2ca2eca7f6cd3db0a7603a6",
+          "sha256": "803832adf42bc8aabe1bc1a82fbc66fcd8cb63cef15764d4369eddd42d08b315",
+          "sha1": "3d34aee82018a0fc40024d71fb53f0da3cb32abe",
+          "md5": "e4d63e09cd8bb43e683f498a5269d7e1"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-sqlite.aar",
+          "url": "storm-driver-sqlite-android-0.1.0-SNAPSHOT.aar",
+          "size": 116308,
+          "sha512": "73d0fcda849fada9e2620da6d08d08acf8d864af005a232b1616f55c40c5fdd37ae39a42665c5f69c50af18de48c9661dff52d17c2ca2eca7f6cd3db0a7603a6",
+          "sha256": "803832adf42bc8aabe1bc1a82fbc66fcd8cb63cef15764d4369eddd42d08b315",
+          "sha1": "3d34aee82018a0fc40024d71fb53f0da3cb32abe",
+          "md5": "e4d63e09cd8bb43e683f498a5269d7e1"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "storm-driver-sqlite-android-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-driver-sqlite-android-0.1.0-SNAPSHOT-sources.jar",
+          "size": 19523,
+          "sha512": "b9998470836c0a284daaa2006dd2371029084bc9464c1e3517e190ed88b83c01b5b43066f44c790bfd836acf654aa07dd4da57b007e3fd5668d103235fe09627",
+          "sha256": "fe05f3f1edfb6ff68b41cdc167ccdb595643db1481ed352ec744f15c53e7312a",
+          "sha1": "71eebfaf5c2e69f2968ed72afeaee4a86cfcbaa7",
+          "md5": "67fdf60999e5c92db5269daaa5f9c99b"
+        }
+      ]
+    }
+  ]
+}

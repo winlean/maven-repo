@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-plugin-migrations/0.1.0-SNAPSHOT/storm-plugin-migrations-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-plugin-migrations",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-client",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-plugin-migrations-mingwX64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-plugin-migrations-mingwx64-0.1.0-SNAPSHOT.klib",
+          "size": 12280,
+          "sha512": "d0e333917f1e27fca4941992a8ce96b8639a1af78ba80b7d61e52b32558ec6368237c33cdc0222803264dc3c76e21e425de510a6de70c6d4f0164c784ccd299c",
+          "sha256": "3a8b14c1b7f98781b4fa8272179ef2c8728c6245c59973a7f04ab80b2522f209",
+          "sha1": "097f35d90696e5af22b354652433585e641bdc9a",
+          "md5": "862aaec11cd5aff34fbaa211050a7012"
+        }
+      ]
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-plugin-migrations-mingwx64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-plugin-migrations-mingwx64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 2862,
+          "sha512": "9a5827b10fd7082c838b45b0e13b30e121b849d33547cab1b9913300f3ef52ab761f80ab5bdd3a43c859aac6e6ec49d3244fd43744225e73e27f55720e092027",
+          "sha256": "cfab5d0d737d6a7045cd2160426c5999c6bd3e699014f6b79daa676fb9f020ad",
+          "sha1": "3f21e3bb1ecda8da6c2d8c36283d4a5cab9792e2",
+          "md5": "51406731f51b3245b7d5f61e5ec959b9"
+        }
+      ]
+    }
+  ]
+}

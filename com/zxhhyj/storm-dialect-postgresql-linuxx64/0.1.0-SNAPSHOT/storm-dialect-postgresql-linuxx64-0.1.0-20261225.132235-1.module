@@ -1,0 +1,79 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-dialect-postgresql/0.1.0-SNAPSHOT/storm-dialect-postgresql-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-dialect-postgresql",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-dialect-postgresql-linuxX64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-dialect-postgresql-linuxx64-0.1.0-SNAPSHOT.klib",
+          "size": 15393,
+          "sha512": "d32d125fd3d655d8ce235e2b4d58c3676aee2b73b453c7a9aa4f8d173c215657c312abdaf6e8043af80e64c104c0687aa2306daf88371be6096f3270ea3da948",
+          "sha256": "a2379f4d333964894ffecd3aa49f533950cd66588d7b61c2a8f26e2f4fb3e529",
+          "sha1": "f32bdd2dd461301dc8e14816fef3488bf732be50",
+          "md5": "61e1379a7cc650542b7a4d01f3118c3f"
+        }
+      ]
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-dialect-postgresql-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-dialect-postgresql-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 5256,
+          "sha512": "a51c3f444328a99552244b681500ae0f1a6e2b044304a69203628486f8489c8d1bbaca246db46dd35c746161d650929f4fbd14b7d55ef9a37ff04baeb2dc3e25",
+          "sha256": "5bf698320edc1fe769d319b6862622118659b2db00ca75b354eaa858e82c90f9",
+          "sha1": "fba3cbaac3db7961210aa5dd3372c8f2788926e4",
+          "md5": "1fd7c65d69e2439c931243ef0372e451"
+        }
+      ]
+    }
+  ]
+}

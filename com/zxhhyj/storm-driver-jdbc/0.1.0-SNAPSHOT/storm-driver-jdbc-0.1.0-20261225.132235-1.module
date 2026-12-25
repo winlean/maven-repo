@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "storm-driver-jdbc",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-jdbc-0.1.0-SNAPSHOT.jar",
+          "url": "storm-driver-jdbc-0.1.0-SNAPSHOT.jar",
+          "size": 112333,
+          "sha512": "6204a69e40c8a2a47edbb68fd3bc69992e46962da3ba2472bd41faf1b46a786dc593d29b89bb0fbc8ff73167cb3d20bd98aed14c9c4bc0c63612bcbc12f90f19",
+          "sha256": "ea51125c0be7480fa3f39cd3c8c0a2076c8d725118a5e7c58f28e34713b7ce76",
+          "sha1": "2981a3177867c873d77fa57c8caf6648c26aa9fe",
+          "md5": "163d1fa0667200551cfc5811e3e7f6f9"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-jdbc-0.1.0-SNAPSHOT.jar",
+          "url": "storm-driver-jdbc-0.1.0-SNAPSHOT.jar",
+          "size": 112333,
+          "sha512": "6204a69e40c8a2a47edbb68fd3bc69992e46962da3ba2472bd41faf1b46a786dc593d29b89bb0fbc8ff73167cb3d20bd98aed14c9c4bc0c63612bcbc12f90f19",
+          "sha256": "ea51125c0be7480fa3f39cd3c8c0a2076c8d725118a5e7c58f28e34713b7ce76",
+          "sha1": "2981a3177867c873d77fa57c8caf6648c26aa9fe",
+          "md5": "163d1fa0667200551cfc5811e3e7f6f9"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "storm-driver-jdbc-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-driver-jdbc-0.1.0-SNAPSHOT-sources.jar",
+          "size": 10431,
+          "sha512": "efb7c4682b98ff20c9d7faee43cb786f4914a5428e67662972a067564f2c38193e6c61429455a4e6b433022d15f6baf0d65d5ee645e5d91c7d88a0d9315fb936",
+          "sha256": "665896ddf007b6f17cf763df52735f63e6da892a820972f6ec5d2b12b718861b",
+          "sha1": "6da894e441f7eaadcf61aef08a3e0c1cc9372a88",
+          "md5": "a466ba2dedfe07d64b497b1b377429aa"
+        }
+      ]
+    }
+  ]
+}

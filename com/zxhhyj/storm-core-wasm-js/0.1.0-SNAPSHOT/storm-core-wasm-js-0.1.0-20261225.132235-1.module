@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-core/0.1.0-SNAPSHOT/storm-core-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-core",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-core-wasm-js-0.1.0-SNAPSHOT.klib",
+          "url": "storm-core-wasm-js-0.1.0-SNAPSHOT.klib",
+          "size": 511961,
+          "sha512": "18818f30b9b8711b676ec5e97fa324caa612476502655707c2847f0e5a100c3e54b62d7079ad456f72c1c0dcd091720e683bb93b33d493f3ac7e4652279ab962",
+          "sha256": "49c70a5dafba9f8d4a7e63423d9a991754cf8d697a01f807b0f638df373e35ee",
+          "sha1": "3866a4e0f57ab07b85621f9d3812b3948d8e6d27",
+          "md5": "0d61b81c89c5a4df42dfa933ce7224cf"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-core-wasm-js-0.1.0-SNAPSHOT.klib",
+          "url": "storm-core-wasm-js-0.1.0-SNAPSHOT.klib",
+          "size": 511961,
+          "sha512": "18818f30b9b8711b676ec5e97fa324caa612476502655707c2847f0e5a100c3e54b62d7079ad456f72c1c0dcd091720e683bb93b33d493f3ac7e4652279ab962",
+          "sha256": "49c70a5dafba9f8d4a7e63423d9a991754cf8d697a01f807b0f638df373e35ee",
+          "sha1": "3866a4e0f57ab07b85621f9d3812b3948d8e6d27",
+          "md5": "0d61b81c89c5a4df42dfa933ce7224cf"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "storm-core-wasm-js-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-core-wasm-js-0.1.0-SNAPSHOT-sources.jar",
+          "size": 150415,
+          "sha512": "09782bbc52672b42226b0708f0d0b361a9065f674a4c214471b8610efd6014fd709b000ea18bd4b3c427944a2493c871fdf2171c6d3b591852e77fdb5463e7b2",
+          "sha256": "0638305721c9ec4faea0ce9b02f97f86de7a99e9174c17ad2ea1719972c5fe8e",
+          "sha1": "30d05acdd86e8150a36f1eabdcb21391e251492c",
+          "md5": "1273fad0e32b6e9e671d837a6a943d39"
+        }
+      ]
+    }
+  ]
+}
