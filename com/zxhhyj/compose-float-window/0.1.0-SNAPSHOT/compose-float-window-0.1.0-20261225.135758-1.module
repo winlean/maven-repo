@@ -1,0 +1,163 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "compose-float-window",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "compose-float-window-0.1.0-SNAPSHOT.aar",
+          "url": "compose-float-window-0.1.0-SNAPSHOT.aar",
+          "size": 15035,
+          "sha512": "bb2db4dfd2d3a80754716282323a239e3c1467e872320651df8cf31ebfcf247bda1d3148c6c1dfe2746e8740cf2e488e9894ad21b2ec13bbf785606af31febc3",
+          "sha256": "f9c12722b3b08a783a91fff7d102c51573d459f2bac44ac86530a7094c736624",
+          "sha1": "8ae1ec9e473f4a6d51cca74e4a409564a7dcb417",
+          "md5": "054ec4a8d0b699882a9b631973a4719a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.12.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.19.1"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.11.1"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-viewmodel",
+          "version": {
+            "requires": "2.11.1"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-viewmodel-savedstate",
+          "version": {
+            "requires": "2.11.1"
+          }
+        },
+        {
+          "group": "androidx.savedstate",
+          "module": "savedstate-ktx",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "compose-float-window-0.1.0-SNAPSHOT.aar",
+          "url": "compose-float-window-0.1.0-SNAPSHOT.aar",
+          "size": 15035,
+          "sha512": "bb2db4dfd2d3a80754716282323a239e3c1467e872320651df8cf31ebfcf247bda1d3148c6c1dfe2746e8740cf2e488e9894ad21b2ec13bbf785606af31febc3",
+          "sha256": "f9c12722b3b08a783a91fff7d102c51573d459f2bac44ac86530a7094c736624",
+          "sha1": "8ae1ec9e473f4a6d51cca74e4a409564a7dcb417",
+          "md5": "054ec4a8d0b699882a9b631973a4719a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "compose-float-window-0.1.0-SNAPSHOT-sources.jar",
+          "url": "compose-float-window-0.1.0-SNAPSHOT-sources.jar",
+          "size": 7346,
+          "sha512": "899469e0f76785c3e003f43189b2cac04ebf38225a2563db288f7cf4a0f24e4d0235f2db2a49c08e7e0902cfba77ec069a7e08e300b845eef5099960199fc5f9",
+          "sha256": "7abc62df570f948edbe5456a18192ca2c306eae67bab1df9406e18cfe2243dad",
+          "sha1": "1ce10b6484ac8d71a6b4c0293a6b2528eb116ece",
+          "md5": "d7d153aae8553c612cea88fa291b6a7e"
+        }
+      ]
+    }
+  ]
+}
