@@ -1,0 +1,165 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../prism-motion-engine-kap/0.1.0-SNAPSHOT/prism-motion-engine-kap-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "prism-motion-engine-kap",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "kap-compose",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-compose",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-ktx",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-motion-engine-kap.aar",
+          "url": "prism-motion-engine-kap-android-0.1.0-SNAPSHOT.aar",
+          "size": 31699,
+          "sha512": "a86a46d3c1c60b65eceb4c454283ea8e7a86b763522e69af7208dda856cfdfa7fd38de837f2ea454c7e6b8b43940dad21613a048bc03b211861a82f6a179fc60",
+          "sha256": "9ca6ed95f2cbe2c40e3a7039888dbacc450ba173647abd26cfe2a806eeb49585",
+          "sha1": "c02f4c8ab4f9652355f5bacde988d8f8e32c49b0",
+          "md5": "df7aa6f17b06b8aa08f7a1a7dcbd7f8c"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "kap-compose",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-compose",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-ktx",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-motion-engine-kap.aar",
+          "url": "prism-motion-engine-kap-android-0.1.0-SNAPSHOT.aar",
+          "size": 31699,
+          "sha512": "a86a46d3c1c60b65eceb4c454283ea8e7a86b763522e69af7208dda856cfdfa7fd38de837f2ea454c7e6b8b43940dad21613a048bc03b211861a82f6a179fc60",
+          "sha256": "9ca6ed95f2cbe2c40e3a7039888dbacc450ba173647abd26cfe2a806eeb49585",
+          "sha1": "c02f4c8ab4f9652355f5bacde988d8f8e32c49b0",
+          "md5": "df7aa6f17b06b8aa08f7a1a7dcbd7f8c"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "prism-motion-engine-kap-android-0.1.0-SNAPSHOT-sources.jar",
+          "url": "prism-motion-engine-kap-android-0.1.0-SNAPSHOT-sources.jar",
+          "size": 7003,
+          "sha512": "12eb1b15d8e0ac14624f1fb2686048c916fd09d12191c860184add5eb2b680ca7ace979a2b5d9645ed0efddb83a4c4763661676a051d6c835b228ee9dd874a0e",
+          "sha256": "93262c681f4e9a16a8d95cac4d44671d334ffa0b2e4f3cd9a9469317137add86",
+          "sha1": "8c0acef70c6b7e2ba6e98e5449ab3f036e7b9b7f",
+          "md5": "e1aa0db674dbb7e6afff49295dfead24"
+        }
+      ]
+    }
+  ]
+}

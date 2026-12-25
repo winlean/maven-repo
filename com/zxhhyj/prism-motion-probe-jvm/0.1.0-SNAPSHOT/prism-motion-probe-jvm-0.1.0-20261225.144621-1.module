@@ -1,0 +1,172 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../prism-motion-probe/0.1.0-SNAPSHOT/prism-motion-probe-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "prism-motion-probe",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-format",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-ktx",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-vap",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-motion-probe-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "prism-motion-probe-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 34939,
+          "sha512": "ac0e4905ececd983257d6a8a5c7bc6b3f809dfc84e56994adb2ddc3ba1a9769c4e3a4a9dcd8d4a74abbcb95b3ff7fb406a6a89e5f41dc2970ec811ddd9071a8f",
+          "sha256": "091764e204dc58829b951780988e49fc50b04af283d7e25d69a459ab045735bf",
+          "sha1": "40b5ce99ab9504d050b8ee775bfe83339a4c64b2",
+          "md5": "1af46fea74c0bbd200859c69b13d4838"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-format",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-ktx",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-vap",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-motion-probe-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "prism-motion-probe-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 34939,
+          "sha512": "ac0e4905ececd983257d6a8a5c7bc6b3f809dfc84e56994adb2ddc3ba1a9769c4e3a4a9dcd8d4a74abbcb95b3ff7fb406a6a89e5f41dc2970ec811ddd9071a8f",
+          "sha256": "091764e204dc58829b951780988e49fc50b04af283d7e25d69a459ab045735bf",
+          "sha1": "40b5ce99ab9504d050b8ee775bfe83339a4c64b2",
+          "md5": "1af46fea74c0bbd200859c69b13d4838"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "prism-motion-probe-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "url": "prism-motion-probe-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "size": 10602,
+          "sha512": "3bf899b27dff6af54107d36e685a32e5dc7cbfa58c56aa891acf9096876fb57d6c96407a27de4a636491622129823db3095791953ab3df445fd2f09cdcda6351",
+          "sha256": "7eee7a83f8f92b935f3b8c60e362953a6b744f70e70574b42e847e24bb313524",
+          "sha1": "8b5d5ccb9ef9d22018f6b720e86fa9836791d283",
+          "md5": "8ba77e38975c5353da8b7144a936ce3b"
+        }
+      ]
+    }
+  ]
+}

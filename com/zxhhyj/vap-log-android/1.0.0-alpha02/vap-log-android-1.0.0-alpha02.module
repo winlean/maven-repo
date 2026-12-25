@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../vap-log/1.0.0-alpha02/vap-log-1.0.0-alpha02.module",
+    "group": "com.zxhhyj",
+    "module": "vap-log",
+    "version": "1.0.0-alpha02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-log.aar",
+          "url": "vap-log-android-1.0.0-alpha02.aar",
+          "size": 9867,
+          "sha512": "5bc3412768f457a879eaca55e23734478e8596b30229fe4309d621492538ea9e284a78ca3f5a147824a6a60b093db11330088eed726dabc7fa027052fb6197f8",
+          "sha256": "58908176e3c5b0c1d3e77de19f15a7a23375ed74141ccdccb94661d508d3dca1",
+          "sha1": "5ba474872590da624c4cc4926ccfb820f5044a3f",
+          "md5": "bfd8ab6307cb399fd6757658f3ad1f0c"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-log.aar",
+          "url": "vap-log-android-1.0.0-alpha02.aar",
+          "size": 9867,
+          "sha512": "5bc3412768f457a879eaca55e23734478e8596b30229fe4309d621492538ea9e284a78ca3f5a147824a6a60b093db11330088eed726dabc7fa027052fb6197f8",
+          "sha256": "58908176e3c5b0c1d3e77de19f15a7a23375ed74141ccdccb94661d508d3dca1",
+          "sha1": "5ba474872590da624c4cc4926ccfb820f5044a3f",
+          "md5": "bfd8ab6307cb399fd6757658f3ad1f0c"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "vap-log-android-1.0.0-alpha02-sources.jar",
+          "url": "vap-log-android-1.0.0-alpha02-sources.jar",
+          "size": 6364,
+          "sha512": "da0b0240cd21fb4edea06e7db47702f4855c5da1c3cad74ac7e71cb8382d10f6eee8049587f7be615c2a7e11a0d0184e250beef4f96edfe89ac9bca722d549c4",
+          "sha256": "da2066bac0632c51a232011c0ba9694e991a8146342ea319bd641e5840b82aec",
+          "sha1": "f469da186d034466cd555fdf0784611b72d121f1",
+          "md5": "d07d2fbf6b57125fc4b114bc113d3ec4"
+        }
+      ]
+    }
+  ]
+}

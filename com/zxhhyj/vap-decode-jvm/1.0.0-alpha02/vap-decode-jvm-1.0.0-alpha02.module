@@ -1,0 +1,119 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "vap-decode-jvm",
+    "version": "1.0.0-alpha02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-decode-jvm-metadata-1.0.0-alpha02.jar",
+          "url": "vap-decode-jvm-1.0.0-alpha02.jar",
+          "size": 2869,
+          "sha512": "8b9d6774f793b71ffda52f520c3847432b8eb0bad6a0cff63fc6121d6684af595b4fc0e42b72c3f0bf8ec923865df5b76408b47a3d488342810dc10bfcf7e346",
+          "sha256": "5bb62a941b5f7afa599647f0e4fd8d68c67588df725fd559758e8cddf5fdcee8",
+          "sha1": "d5af7a4bcff95eb57e69d5866b904f75fe0c2cc5",
+          "md5": "a75f45ba451a09db3d74a6e9b586f221"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "vap-decode-jvm-kotlin-1.0.0-alpha02-sources.jar",
+          "url": "vap-decode-jvm-1.0.0-alpha02-sources.jar",
+          "size": 2483,
+          "sha512": "9826fac4a9f535dc8df5a1cd5341e85e550fe9f00a3770fa242d1f32767adb1a6dc31f1748d4b01255be53652f8af0e43b7e3c6610068db92f12eef0f14db9b9",
+          "sha256": "e8950f8b9dcdf14bb31ddfbe3ce7c329fb9252f203aaccc842e9d233040e132e",
+          "sha1": "6fa109c0ef491dcc5295c03cf7371efe1fbbc8a0",
+          "md5": "62719ef32d532e1469805deecb0d5a8e"
+        }
+      ]
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../vap-decode-jvm-jvm/1.0.0-alpha02/vap-decode-jvm-jvm-1.0.0-alpha02.module",
+        "group": "com.zxhhyj",
+        "module": "vap-decode-jvm-jvm",
+        "version": "1.0.0-alpha02"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../vap-decode-jvm-jvm/1.0.0-alpha02/vap-decode-jvm-jvm-1.0.0-alpha02.module",
+        "group": "com.zxhhyj",
+        "module": "vap-decode-jvm-jvm",
+        "version": "1.0.0-alpha02"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../vap-decode-jvm-jvm/1.0.0-alpha02/vap-decode-jvm-jvm-1.0.0-alpha02.module",
+        "group": "com.zxhhyj",
+        "module": "vap-decode-jvm-jvm",
+        "version": "1.0.0-alpha02"
+      }
+    }
+  ]
+}

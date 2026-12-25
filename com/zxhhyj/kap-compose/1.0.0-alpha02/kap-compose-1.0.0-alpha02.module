@@ -1,0 +1,159 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "kap-compose",
+    "version": "1.0.0-alpha02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "kap-android",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kap-compose-1.0.0-alpha02.aar",
+          "url": "kap-compose-1.0.0-alpha02.aar",
+          "size": 163360,
+          "sha512": "273a01490c8d33d04ed97076c21a14a9ba81d1c8e91212cb808c6010e4ba98ca2aab8b049e9af37466df5c3df3acffbdc9d89ccc451027def7c36ef79d7b7bdd",
+          "sha256": "c642fae94b327d6d4acae0e6e5d0de5ca04055e30809e27eabdfff50400a1ffb",
+          "sha1": "785089cfe85adb9d9b866475f42b343c811a8421",
+          "md5": "181871a1774a8bbad4b3236303142ae6"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui-tooling-preview",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "kap-android",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kap-compose-1.0.0-alpha02.aar",
+          "url": "kap-compose-1.0.0-alpha02.aar",
+          "size": 163360,
+          "sha512": "273a01490c8d33d04ed97076c21a14a9ba81d1c8e91212cb808c6010e4ba98ca2aab8b049e9af37466df5c3df3acffbdc9d89ccc451027def7c36ef79d7b7bdd",
+          "sha256": "c642fae94b327d6d4acae0e6e5d0de5ca04055e30809e27eabdfff50400a1ffb",
+          "sha1": "785089cfe85adb9d9b866475f42b343c811a8421",
+          "md5": "181871a1774a8bbad4b3236303142ae6"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "kap-compose-1.0.0-alpha02-sources.jar",
+          "url": "kap-compose-1.0.0-alpha02-sources.jar",
+          "size": 31363,
+          "sha512": "ba389c5f0ce25f7588648aeb411121d3abfc6ddf170b1b432fd12f1680938db63c250f75daa03723e1dec2d87cb866fc057e21d6a257eb7a57396e2cbe9c5151",
+          "sha256": "92e4dcac1529d9472262bee19df8e8b630e8fa6caee9f5a81c9ebb8794920db5",
+          "sha1": "198ddff8b46b42fe5831fb3f716243c7990bb260",
+          "md5": "0a09be99f1dc675babe2f12bf796e7f5"
+        }
+      ]
+    }
+  ]
+}

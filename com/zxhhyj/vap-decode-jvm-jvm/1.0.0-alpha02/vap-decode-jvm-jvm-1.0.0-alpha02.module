@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../vap-decode-jvm/1.0.0-alpha02/vap-decode-jvm-1.0.0-alpha02.module",
+    "group": "com.zxhhyj",
+    "module": "vap-decode-jvm",
+    "version": "1.0.0-alpha02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "vap-decode-api",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-decode-jvm-jvm-1.0.0-alpha02.jar",
+          "url": "vap-decode-jvm-jvm-1.0.0-alpha02.jar",
+          "size": 33330,
+          "sha512": "2c17b6088fef87e85d289a0c029ce6d9a06b15b99984a8409a32290b96827b447e0484ba803273bc1128af92bb2234266cb03d55f7173d7a5f8ed51f1986e300",
+          "sha256": "ec8c43c8727ea7cfcdd78e5bae83a6fe2b88db615cbff8792ac20afab7d4e6da",
+          "sha1": "24182e7f720fca6579fa5db411671770fea752d7",
+          "md5": "0debb46b0499ad5ab8219b1101ccfc8e"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "vap-decode-api",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.bytedeco",
+          "module": "ffmpeg-platform",
+          "version": {
+            "requires": "8.0.1-1.5.13"
+          }
+        },
+        {
+          "group": "org.jetbrains.skiko",
+          "module": "skiko-awt",
+          "version": {
+            "requires": "0.150.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-decode-jvm-jvm-1.0.0-alpha02.jar",
+          "url": "vap-decode-jvm-jvm-1.0.0-alpha02.jar",
+          "size": 33330,
+          "sha512": "2c17b6088fef87e85d289a0c029ce6d9a06b15b99984a8409a32290b96827b447e0484ba803273bc1128af92bb2234266cb03d55f7173d7a5f8ed51f1986e300",
+          "sha256": "ec8c43c8727ea7cfcdd78e5bae83a6fe2b88db615cbff8792ac20afab7d4e6da",
+          "sha1": "24182e7f720fca6579fa5db411671770fea752d7",
+          "md5": "0debb46b0499ad5ab8219b1101ccfc8e"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "vap-decode-jvm-jvm-1.0.0-alpha02-sources.jar",
+          "url": "vap-decode-jvm-jvm-1.0.0-alpha02-sources.jar",
+          "size": 11768,
+          "sha512": "b369c87fffc635f741353d950ee86cb379d227ffcc00561c93ad426f34c173d403ea0053babe3e12b0e742eb28fc01fc1deeef369512dbc4ee65ab8ac3a97a31",
+          "sha256": "b69077151a045eaec1cec671c0910d8cf1d4a625363685fbc85fb55dd679e9d4",
+          "sha1": "79e1be85a518d0de0a9a55dee5b624b7365d8e73",
+          "md5": "3651bba6a2333e75608f6cea39bcdc0c"
+        }
+      ]
+    }
+  ]
+}

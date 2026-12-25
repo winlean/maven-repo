@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../prism-motion-native-loader/0.1.0-SNAPSHOT/prism-motion-native-loader-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "prism-motion-native-loader",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "utils-jvm-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "prism-motion-native-loader-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 3318,
+          "sha512": "3656ba493bb8c101aeb3785d182e3a208cbe10050369500f91b5bc7c0eeb551c240bacce997ac543aec88b532d7202a24cfe5291f460dfae09eeb4f331bb5752",
+          "sha256": "95912d999a9182f86807ffe2398c749839f5fb4bb6c12c12131fcdbc9166e532",
+          "sha1": "c17527f802a33c48e2b207d20ad15f0ce94bcc6e",
+          "md5": "b12ab50d36d2efebe1f5467f4c3fca3d"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "utils-jvm-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "prism-motion-native-loader-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 3318,
+          "sha512": "3656ba493bb8c101aeb3785d182e3a208cbe10050369500f91b5bc7c0eeb551c240bacce997ac543aec88b532d7202a24cfe5291f460dfae09eeb4f331bb5752",
+          "sha256": "95912d999a9182f86807ffe2398c749839f5fb4bb6c12c12131fcdbc9166e532",
+          "sha1": "c17527f802a33c48e2b207d20ad15f0ce94bcc6e",
+          "md5": "b12ab50d36d2efebe1f5467f4c3fca3d"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "utils-jvm-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "url": "prism-motion-native-loader-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "size": 1959,
+          "sha512": "face5cd637101f0252c4573b9cadc0e071c1149f7add1abf0e46b3dbdacc83e46817edcf582bf971605689e22d3f80e0468bdd2f8845b2eb34871fd78869a1a2",
+          "sha256": "bf9d6b8eb5dbaa77e9829887ba61e4c37b8679e552e031bf8f29bd20124175da",
+          "sha1": "a1807b8b318234433efa09488d580c5e9070a1af",
+          "md5": "3470a2f9638ea5bd487f5bd8af8afec5"
+        }
+      ]
+    }
+  ]
+}

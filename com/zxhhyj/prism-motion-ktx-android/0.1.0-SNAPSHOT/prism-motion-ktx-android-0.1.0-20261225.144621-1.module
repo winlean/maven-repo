@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../prism-motion-ktx/0.1.0-SNAPSHOT/prism-motion-ktx-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "prism-motion-ktx",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-format",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-motion-ktx.aar",
+          "url": "prism-motion-ktx-android-0.1.0-SNAPSHOT.aar",
+          "size": 12952,
+          "sha512": "dec19799b32d1e6ba43d24c810d0b13b0d6a8b8d91162a3adb13a3e07ceb89b5e7210f5c76e54aadfb92e9b6e23ea99268d11ba039f20be6b1348d4632545d45",
+          "sha256": "7a6400632e62d9ccf288ba88e5f80ae0b4e04d5eff7f6b370704e80fc27a2566",
+          "sha1": "e324a6399f3c27ac7ba598e99fc1d3a0fff1f5e5",
+          "md5": "4192a7e823e47c2b8a3c5ed9d6460621"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-format",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-motion-ktx.aar",
+          "url": "prism-motion-ktx-android-0.1.0-SNAPSHOT.aar",
+          "size": 12952,
+          "sha512": "dec19799b32d1e6ba43d24c810d0b13b0d6a8b8d91162a3adb13a3e07ceb89b5e7210f5c76e54aadfb92e9b6e23ea99268d11ba039f20be6b1348d4632545d45",
+          "sha256": "7a6400632e62d9ccf288ba88e5f80ae0b4e04d5eff7f6b370704e80fc27a2566",
+          "sha1": "e324a6399f3c27ac7ba598e99fc1d3a0fff1f5e5",
+          "md5": "4192a7e823e47c2b8a3c5ed9d6460621"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "prism-motion-ktx-android-0.1.0-SNAPSHOT-sources.jar",
+          "url": "prism-motion-ktx-android-0.1.0-SNAPSHOT-sources.jar",
+          "size": 3903,
+          "sha512": "59ace0f4d099d825ea56b686c5bfc4906bc46a25099f9be7ba4996052bdd9e445c2e5a91ce0da9a5dc5cefdaa3888c06aeab33db6da1db87262752ab788b05be",
+          "sha256": "61a55424a428284db7f88b4d1b1f8872b9d38139c18dcbed4e799da286c42fd2",
+          "sha1": "c753a4a1977956b7172b10c0c824a2656119f1c6",
+          "md5": "1e07c5da2d358972e234609b98d77ab9"
+        }
+      ]
+    }
+  ]
+}

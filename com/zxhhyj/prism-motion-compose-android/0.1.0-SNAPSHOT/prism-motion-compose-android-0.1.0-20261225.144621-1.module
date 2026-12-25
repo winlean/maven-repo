@@ -1,0 +1,172 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../prism-motion-compose/0.1.0-SNAPSHOT/prism-motion-compose-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "prism-motion-compose",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-motion-compose.aar",
+          "url": "prism-motion-compose-android-0.1.0-SNAPSHOT.aar",
+          "size": 186924,
+          "sha512": "9fe2d0541fc8bfa1a454e4cafbf34f9d99e5260623810c19c84e10f6674f2f7d0b1dee072f2d3a26bb912ac9f8e0dbf0e17f9639aceaf1c1d1b953236b8d64ee",
+          "sha256": "6c7eb00f7eaa69d5bf9a44d379f8e77e40d0ce342915026e7aaeb8e447e58b23",
+          "sha1": "56efecc07acefa326543761e8c5d143357b372bb",
+          "md5": "1bb19ad8f5fff3a968badc3253f09642"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-motion-compose.aar",
+          "url": "prism-motion-compose-android-0.1.0-SNAPSHOT.aar",
+          "size": 186924,
+          "sha512": "9fe2d0541fc8bfa1a454e4cafbf34f9d99e5260623810c19c84e10f6674f2f7d0b1dee072f2d3a26bb912ac9f8e0dbf0e17f9639aceaf1c1d1b953236b8d64ee",
+          "sha256": "6c7eb00f7eaa69d5bf9a44d379f8e77e40d0ce342915026e7aaeb8e447e58b23",
+          "sha1": "56efecc07acefa326543761e8c5d143357b372bb",
+          "md5": "1bb19ad8f5fff3a968badc3253f09642"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "prism-motion-compose-android-0.1.0-SNAPSHOT-sources.jar",
+          "url": "prism-motion-compose-android-0.1.0-SNAPSHOT-sources.jar",
+          "size": 24858,
+          "sha512": "285ba547ce772493d522a636d1748ac18b723f6348a76f7ca306e01421ace420e8663ff5021212a8fbeb686b662876f22439e0ae3727c60f6e7f11bcedab5456",
+          "sha256": "ecf1be6d91c9431f3b6b172804d186cd465c01da774d873c8d9ba0e525653557",
+          "sha1": "314a0f9b14e69027be005cc14f665c52413bc9de",
+          "md5": "737da3643f5adf0b3718444a17b66f9c"
+        }
+      ]
+    }
+  ]
+}

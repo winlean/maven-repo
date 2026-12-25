@@ -1,0 +1,197 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "prism-motion-engine-vap",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-compose",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-format",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "prism-motion-vap",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "prism-motion-engine-vap-metadata-0.1.0-SNAPSHOT.jar",
+          "url": "prism-motion-engine-vap-0.1.0-SNAPSHOT.jar",
+          "size": 731,
+          "sha512": "aa5d56924a15983a3c744d8023861fb8653d745ed7e0753e57b766e18a2e1f04370f0043786d8afdeb1fd95801ad09b55599d1e519a94e3a3fac50145e44da8a",
+          "sha256": "a05932ca81ef658812545099e50197c28f1058244499dbe3c19304e1c6a4e4de",
+          "sha1": "dea25da99249b120ce4e23f4f1e0ad52a7c577fd",
+          "md5": "79bee142b807fdf9895472287830b87b"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "prism-motion-engine-vap-kotlin-0.1.0-SNAPSHOT-sources.jar",
+          "url": "prism-motion-engine-vap-0.1.0-SNAPSHOT-sources.jar",
+          "size": 1988,
+          "sha512": "c980ede04f559e85798a15eeb2373d7c3bee04335a80a605eb5e7a9df93e1cae3aa3d063eb66c428e54f479685aff66440ff760608da4c3178fde75109cbf85d",
+          "sha256": "655338948086f3e7f1e1ac2c0eee69cfb3495f53d6e6f58d20f5c33dea93d6ab",
+          "sha1": "90c7db110194c7bdd69dba593f4d03638568b7b1",
+          "md5": "cfce2bcabcf84f7e6a8a1ca2251575e1"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../prism-motion-engine-vap-android/0.1.0-SNAPSHOT/prism-motion-engine-vap-android-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "prism-motion-engine-vap-android",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../prism-motion-engine-vap-android/0.1.0-SNAPSHOT/prism-motion-engine-vap-android-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "prism-motion-engine-vap-android",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../prism-motion-engine-vap-android/0.1.0-SNAPSHOT/prism-motion-engine-vap-android-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "prism-motion-engine-vap-android",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../prism-motion-engine-vap-jvm/0.1.0-SNAPSHOT/prism-motion-engine-vap-jvm-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "prism-motion-engine-vap-jvm",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../prism-motion-engine-vap-jvm/0.1.0-SNAPSHOT/prism-motion-engine-vap-jvm-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "prism-motion-engine-vap-jvm",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../prism-motion-engine-vap-jvm/0.1.0-SNAPSHOT/prism-motion-engine-vap-jvm-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "prism-motion-engine-vap-jvm",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    }
+  ]
+}

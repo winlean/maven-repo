@@ -1,0 +1,117 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "kap-android",
+    "version": "1.0.0-alpha02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "kap-core",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kap-android-1.0.0-alpha02.aar",
+          "url": "kap-android-1.0.0-alpha02.aar",
+          "size": 242969,
+          "sha512": "05e66af904fea8808d70dce853ae8da43505d0fa5e8ff9c522b36ddbdd0980122389bb10eb1f5a3d8bd707c1b36413f343f06f9a18974d89078781166496cf22",
+          "sha256": "f11084f1cde6e0c1dbc748893719493f702fe83ec3f33a0856caa4c408c4788d",
+          "sha1": "7eb7cb94b011f1e147a33c1ba0ae1dfd87d8f64d",
+          "md5": "b6dd0b28be227236500406f26d58f42a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "kap-core",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kap-android-1.0.0-alpha02.aar",
+          "url": "kap-android-1.0.0-alpha02.aar",
+          "size": 242969,
+          "sha512": "05e66af904fea8808d70dce853ae8da43505d0fa5e8ff9c522b36ddbdd0980122389bb10eb1f5a3d8bd707c1b36413f343f06f9a18974d89078781166496cf22",
+          "sha256": "f11084f1cde6e0c1dbc748893719493f702fe83ec3f33a0856caa4c408c4788d",
+          "sha1": "7eb7cb94b011f1e147a33c1ba0ae1dfd87d8f64d",
+          "md5": "b6dd0b28be227236500406f26d58f42a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "kap-android-1.0.0-alpha02-sources.jar",
+          "url": "kap-android-1.0.0-alpha02-sources.jar",
+          "size": 306600,
+          "sha512": "32a63d8014312775f11b772f4df5afc0e34cfaf4fed685bb73a16a60708b0c34af846cfd6fad6fa5ce4ef9f8463398bf508328725e986231b934d6113ce033ac",
+          "sha256": "731ae7495dbadcc7a05be09c4e193e9355a334332a3ee80e81ca04d24da797d6",
+          "sha1": "052ae34a7b9af9440fb79c3eafc296b03b7e2b63",
+          "md5": "4e7e39c4203e1d2fdaddb284fe6fc9f8"
+        }
+      ]
+    }
+  ]
+}

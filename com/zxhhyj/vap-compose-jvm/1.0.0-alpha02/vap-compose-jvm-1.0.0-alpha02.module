@@ -1,0 +1,172 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../vap-compose/1.0.0-alpha02/vap-compose-1.0.0-alpha02.module",
+    "group": "com.zxhhyj",
+    "module": "vap-compose",
+    "version": "1.0.0-alpha02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "vap-decode-api",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-compose-jvm-1.0.0-alpha02.jar",
+          "url": "vap-compose-jvm-1.0.0-alpha02.jar",
+          "size": 119611,
+          "sha512": "a9558ca76199ceb6155d28fab4c6fc58b54b2aa449f2275bc778893a0e02aae9c4974a4e10cdfa8b7c5d285b97cbc48f20b15b6a88a3b40a4cd1c2afa552b83c",
+          "sha256": "3e69cc89732e7292d0c7c0ae120a8ba4cc4f466ce319d50c58e9a1c25036a6ba",
+          "sha1": "a87debe9f2e39f71e2776293f4d30ddba5e4fac2",
+          "md5": "8ce002ef02cd3e789ca0e640475f516a"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "vap-decode-api",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "vap-decode-jvm",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "vap-log",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.material",
+          "module": "material",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-compose-jvm-1.0.0-alpha02.jar",
+          "url": "vap-compose-jvm-1.0.0-alpha02.jar",
+          "size": 119611,
+          "sha512": "a9558ca76199ceb6155d28fab4c6fc58b54b2aa449f2275bc778893a0e02aae9c4974a4e10cdfa8b7c5d285b97cbc48f20b15b6a88a3b40a4cd1c2afa552b83c",
+          "sha256": "3e69cc89732e7292d0c7c0ae120a8ba4cc4f466ce319d50c58e9a1c25036a6ba",
+          "sha1": "a87debe9f2e39f71e2776293f4d30ddba5e4fac2",
+          "md5": "8ce002ef02cd3e789ca0e640475f516a"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "vap-compose-jvm-1.0.0-alpha02-sources.jar",
+          "url": "vap-compose-jvm-1.0.0-alpha02-sources.jar",
+          "size": 35849,
+          "sha512": "7428b506922dfc2ed4b1e4ee25729d6c55f6a10f6f326192c677e64594c0eae51cf5753b1340889b9adfeea54b7d466e27f231a8d398b83259adeeddf2d6d397",
+          "sha256": "1b6fde4372a8a93f399e26ad0d6bdc679cffa1f6dbd24d43706312cdf2d4c465",
+          "sha1": "7f91628521fe69fbdc9aba972e61065499a1d927",
+          "md5": "67a5035bc7a1b331cbf2206340a15412"
+        }
+      ]
+    }
+  ]
+}

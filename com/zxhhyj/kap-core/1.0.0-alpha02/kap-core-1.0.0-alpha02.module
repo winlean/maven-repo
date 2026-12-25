@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "kap-core",
+    "version": "1.0.0-alpha02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kap-core-1.0.0-alpha02.jar",
+          "url": "kap-core-1.0.0-alpha02.jar",
+          "size": 26684,
+          "sha512": "f12d6fd36ec8635b07884aef3a179de329bbdb5936b208f2755dbe369734159a6a6eb4e438f95c2b1751b2b3185564a4e4b1208caa2b3f146b4a1ac2bc884170",
+          "sha256": "7aa393a9206f26390af001ee601b4b7959181842ed4fb61d4915b649e0c8b93d",
+          "sha1": "f6e0b9d84efb0eec0c3c52fb3111119b49cbccca",
+          "md5": "fe8f1e61cc3370242ec1937c1b61ee9d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kap-core-1.0.0-alpha02.jar",
+          "url": "kap-core-1.0.0-alpha02.jar",
+          "size": 26684,
+          "sha512": "f12d6fd36ec8635b07884aef3a179de329bbdb5936b208f2755dbe369734159a6a6eb4e438f95c2b1751b2b3185564a4e4b1208caa2b3f146b4a1ac2bc884170",
+          "sha256": "7aa393a9206f26390af001ee601b4b7959181842ed4fb61d4915b649e0c8b93d",
+          "sha1": "f6e0b9d84efb0eec0c3c52fb3111119b49cbccca",
+          "md5": "fe8f1e61cc3370242ec1937c1b61ee9d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "kap-core-1.0.0-alpha02-sources.jar",
+          "url": "kap-core-1.0.0-alpha02-sources.jar",
+          "size": 12226,
+          "sha512": "97e635d1c4efcbf148f645bf1e2cd1a701bb7e23beb9a1de13fcf5d3247e81a19003cf4f594dc95636dc2112ca70d06917fb7197aef28e889136b80dfa66a1ff",
+          "sha256": "f6a20bc6ae7c8bf67858e1f1e64a64c78ca69b207ab080a17b07c7c9cd0110a8",
+          "sha1": "f517f1d236555d5427e272f2fba0f438da101d0b",
+          "md5": "9c622425ef289b3288caed20b523186b"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "vap-vk-android",
+    "version": "1.0.0-alpha02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-vk-android-1.0.0-alpha02.aar",
+          "url": "vap-vk-android-1.0.0-alpha02.aar",
+          "size": 840847,
+          "sha512": "604b755f03dc68d463b2c906acacbf4345972860fa16e2360efbb7c04f43dbadfef6b4cb09f0ec10ec79c091ab636d2ce1e81f5e265c39d6cb64728a35e72393",
+          "sha256": "d5ef12146e0e4e45cfc0ad3ed6313aa9c42679f1635f5490cee30f8612c204fd",
+          "sha1": "4ef2a8e91ab67d5b61ca49ea10eaffc27e1ea364",
+          "md5": "bf9025cecccfe43cbfb58b5032f4a4e3"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-vk-android-1.0.0-alpha02.aar",
+          "url": "vap-vk-android-1.0.0-alpha02.aar",
+          "size": 840847,
+          "sha512": "604b755f03dc68d463b2c906acacbf4345972860fa16e2360efbb7c04f43dbadfef6b4cb09f0ec10ec79c091ab636d2ce1e81f5e265c39d6cb64728a35e72393",
+          "sha256": "d5ef12146e0e4e45cfc0ad3ed6313aa9c42679f1635f5490cee30f8612c204fd",
+          "sha1": "4ef2a8e91ab67d5b61ca49ea10eaffc27e1ea364",
+          "md5": "bf9025cecccfe43cbfb58b5032f4a4e3"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "vap-vk-android-1.0.0-alpha02-sources.jar",
+          "url": "vap-vk-android-1.0.0-alpha02-sources.jar",
+          "size": 70149,
+          "sha512": "11eeb85e53301df81252dc2aff6b05bd03dd8242e38fd0b4c34fb16f5c494dcbd30d1dc07facf1f30de304494f98864f454e42f44ba4bf8bb25c22fcd0d81270",
+          "sha256": "a5e4388207aa0a79b4a022cf0ff594473fe6999f8183a6fa894f279b83b8d9b1",
+          "sha1": "f58df10834ed0f8dabd873a45addd13ea85986fd",
+          "md5": "3c7715486f7c44c6a3a486fa1c64fbd3"
+        }
+      ]
+    }
+  ]
+}

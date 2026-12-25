@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../vap-decode-android/1.0.0-alpha02/vap-decode-android-1.0.0-alpha02.module",
+    "group": "com.zxhhyj",
+    "module": "vap-decode-android",
+    "version": "1.0.0-alpha02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "vap-decode-api",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-decode-android.aar",
+          "url": "vap-decode-android-android-1.0.0-alpha02.aar",
+          "size": 159652,
+          "sha512": "e8789ba0bac0e3cc5ccbf1840d3c40107ecdd4c40a84a3f1b44ad927d28ff6c8c9d0408f708cc2684af53568e7f7ddfa7f219728c486f406b7f5fa40b3d314a4",
+          "sha256": "a86e7c84cfac1bd64cf4f3e99829e4ceff8d64b3598d51ff5e5cd4fb8364c6c0",
+          "sha1": "6ed4b4a6ed1bf3f41dcd5da359ed8ea20aa59c11",
+          "md5": "8785c5a70e7b7fbaefb217f5e23c6745"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "vap-decode-api",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "vap-log",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "com.zxhhyj",
+          "module": "vap-vk-android",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-decode-android.aar",
+          "url": "vap-decode-android-android-1.0.0-alpha02.aar",
+          "size": 159652,
+          "sha512": "e8789ba0bac0e3cc5ccbf1840d3c40107ecdd4c40a84a3f1b44ad927d28ff6c8c9d0408f708cc2684af53568e7f7ddfa7f219728c486f406b7f5fa40b3d314a4",
+          "sha256": "a86e7c84cfac1bd64cf4f3e99829e4ceff8d64b3598d51ff5e5cd4fb8364c6c0",
+          "sha1": "6ed4b4a6ed1bf3f41dcd5da359ed8ea20aa59c11",
+          "md5": "8785c5a70e7b7fbaefb217f5e23c6745"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "vap-decode-android-android-1.0.0-alpha02-sources.jar",
+          "url": "vap-decode-android-android-1.0.0-alpha02-sources.jar",
+          "size": 61179,
+          "sha512": "49640342954c27966357b0e13428c8b6226185b0ed5a9b274f2c46a38c6a62532b1478b70db64b53685d2e80f3a43e498425b368bcda4d4725c858dadd231bd4",
+          "sha256": "de829520464e87ec15bd9ef86c6e5348aea20b0d0d714751a792de5e737f9511",
+          "sha1": "999e372bc426611a934482e010ea9733f41bf49c",
+          "md5": "a769056b1060a3dd158dfa2942f1520a"
+        }
+      ]
+    }
+  ]
+}

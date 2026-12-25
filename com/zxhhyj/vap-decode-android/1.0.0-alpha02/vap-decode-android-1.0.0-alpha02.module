@@ -1,0 +1,119 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "vap-decode-android",
+    "version": "1.0.0-alpha02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-decode-android-metadata-1.0.0-alpha02.jar",
+          "url": "vap-decode-android-1.0.0-alpha02.jar",
+          "size": 2894,
+          "sha512": "5b69c42c5744e3840c06900d5002e448c5e1da8d16e8871ad7705089c5e2ba61152f79b51a9d4535c85b89b3685e686024b6492458a3fa1784d9caddd38c089f",
+          "sha256": "b95f620e67a8d993939486ca8806bbc8ceb37a07afa704ec84d0db288822779d",
+          "sha1": "170c8bb78bc61096606f5d11cfaa5908bcb51a8b",
+          "md5": "a99eb84472d1c777b6e502842a2de5ee"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "vap-decode-android-kotlin-1.0.0-alpha02-sources.jar",
+          "url": "vap-decode-android-1.0.0-alpha02-sources.jar",
+          "size": 2507,
+          "sha512": "0e951f0097332e4ad0d602a4d3f6d08eefb27b4d8716eba0d5958bdbc095d19b81a60bdf55dcccf5ea0b960e5cd1b07bc3347cb212bc053fe1972687c1cb0c9e",
+          "sha256": "7b1f3ca3c0a8a1f6e02efd4f1cc868f91ce6a9e9b041e2852ae435ffa4c33540",
+          "sha1": "9cd0d88e965c3004dd9cb5398b3cf4934022a594",
+          "md5": "45c03c88e3fa68a79dfdb1bb746802a7"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../vap-decode-android-android/1.0.0-alpha02/vap-decode-android-android-1.0.0-alpha02.module",
+        "group": "com.zxhhyj",
+        "module": "vap-decode-android-android",
+        "version": "1.0.0-alpha02"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../vap-decode-android-android/1.0.0-alpha02/vap-decode-android-android-1.0.0-alpha02.module",
+        "group": "com.zxhhyj",
+        "module": "vap-decode-android-android",
+        "version": "1.0.0-alpha02"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../vap-decode-android-android/1.0.0-alpha02/vap-decode-android-android-1.0.0-alpha02.module",
+        "group": "com.zxhhyj",
+        "module": "vap-decode-android-android",
+        "version": "1.0.0-alpha02"
+      }
+    }
+  ]
+}

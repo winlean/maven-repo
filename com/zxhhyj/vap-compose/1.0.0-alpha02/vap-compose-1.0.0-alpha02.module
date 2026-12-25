@@ -1,0 +1,176 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "vap-compose",
+    "version": "1.0.0-alpha02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "vap-decode-api",
+          "version": {
+            "requires": "1.0.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-compose-metadata-1.0.0-alpha02.jar",
+          "url": "vap-compose-1.0.0-alpha02.jar",
+          "size": 2981,
+          "sha512": "53df698e2647743e66302ffa32a2f9540d31cdd1597fd941a7cdeb079fa89c7f73bbe5d5d7775b2e16557ee819d13ea3d09ffb11d8544e093bea463d857861d2",
+          "sha256": "0c77308f2cf5f1c5b00f650ba14c2a9a59b01a910c941b59d6d51b5740be6d7b",
+          "sha1": "fce602546fa9a51d81bfe5d714403bfda05454b4",
+          "md5": "be9f3f78e5168d9bc7dc780b304cd3b7"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "vap-compose-kotlin-1.0.0-alpha02-sources.jar",
+          "url": "vap-compose-1.0.0-alpha02-sources.jar",
+          "size": 30564,
+          "sha512": "5288a59ed38f4c25c4b441eed00a949e834ede0afd7120bcb9b0c2c6984a82bb64f1f7785c58d649b04be4fcc136461b737a9bb50fc84d32e8b560c1da2f8263",
+          "sha256": "1f909a1cb2b6f14e9c6d563eeee594271c7b9d50346197cecb8db99ddfa25c19",
+          "sha1": "2d473cf417bd1f5f355659de6987aa1a6ac63f2c",
+          "md5": "e6564adce3c53173b601248f8c312aeb"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../vap-compose-android/1.0.0-alpha02/vap-compose-android-1.0.0-alpha02.module",
+        "group": "com.zxhhyj",
+        "module": "vap-compose-android",
+        "version": "1.0.0-alpha02"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../vap-compose-android/1.0.0-alpha02/vap-compose-android-1.0.0-alpha02.module",
+        "group": "com.zxhhyj",
+        "module": "vap-compose-android",
+        "version": "1.0.0-alpha02"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../vap-compose-android/1.0.0-alpha02/vap-compose-android-1.0.0-alpha02.module",
+        "group": "com.zxhhyj",
+        "module": "vap-compose-android",
+        "version": "1.0.0-alpha02"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../vap-compose-jvm/1.0.0-alpha02/vap-compose-jvm-1.0.0-alpha02.module",
+        "group": "com.zxhhyj",
+        "module": "vap-compose-jvm",
+        "version": "1.0.0-alpha02"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../vap-compose-jvm/1.0.0-alpha02/vap-compose-jvm-1.0.0-alpha02.module",
+        "group": "com.zxhhyj",
+        "module": "vap-compose-jvm",
+        "version": "1.0.0-alpha02"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../vap-compose-jvm/1.0.0-alpha02/vap-compose-jvm-1.0.0-alpha02.module",
+        "group": "com.zxhhyj",
+        "module": "vap-compose-jvm",
+        "version": "1.0.0-alpha02"
+      }
+    }
+  ]
+}

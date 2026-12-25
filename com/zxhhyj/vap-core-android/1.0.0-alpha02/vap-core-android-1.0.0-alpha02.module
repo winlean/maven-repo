@@ -1,0 +1,109 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../vap-core/1.0.0-alpha02/vap-core-1.0.0-alpha02.module",
+    "group": "com.zxhhyj",
+    "module": "vap-core",
+    "version": "1.0.0-alpha02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-core.aar",
+          "url": "vap-core-android-1.0.0-alpha02.aar",
+          "size": 39372,
+          "sha512": "10d7368ee03d6d4523975418ff0a44193545edf9eaabe952a5e5268ad9f413132dd47ae48812694aa5b865f764d5e1c9d52d3a5c23ef8a616b819327f4e4b459",
+          "sha256": "b4fb2bb7f63f9719bcb11c9c3a3ca73dc071b9655ada9133caaa5981f4cd0321",
+          "sha1": "bf50eaee75ec370eb18d265a18a6e9f30d24d320",
+          "md5": "22c257e92a6a906d3200320432e79c8c"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vap-core.aar",
+          "url": "vap-core-android-1.0.0-alpha02.aar",
+          "size": 39372,
+          "sha512": "10d7368ee03d6d4523975418ff0a44193545edf9eaabe952a5e5268ad9f413132dd47ae48812694aa5b865f764d5e1c9d52d3a5c23ef8a616b819327f4e4b459",
+          "sha256": "b4fb2bb7f63f9719bcb11c9c3a3ca73dc071b9655ada9133caaa5981f4cd0321",
+          "sha1": "bf50eaee75ec370eb18d265a18a6e9f30d24d320",
+          "md5": "22c257e92a6a906d3200320432e79c8c"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "vap-core-android-1.0.0-alpha02-sources.jar",
+          "url": "vap-core-android-1.0.0-alpha02-sources.jar",
+          "size": 10763,
+          "sha512": "22d58fb85e03dda2bbbab13a6cc6a34b49a05f02f00ce8f3c0a0f112d58a8235b74ecc8189f2590ec92937b3a986cbb75553396fd1218a1eab3543fa739773e8",
+          "sha256": "b97c4fb0ed919ab3798d5bd833659e80cfc8fda69b43f8d6a974b121e932e73b",
+          "sha1": "f7fa2095ef363348e6d89812cbd135e6bc788eb5",
+          "md5": "33c48059214116f6c54ad90a344b0094"
+        }
+      ]
+    }
+  ]
+}
