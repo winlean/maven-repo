@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../star-music-protocol/0.1.0-SNAPSHOT/star-music-protocol-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "star-music-protocol",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "star-music-protocol-wasm-js-0.1.0-SNAPSHOT.klib",
+          "url": "star-music-protocol-wasm-js-0.1.0-SNAPSHOT.klib",
+          "size": 300680,
+          "sha512": "eb0dabf3d1eeb09b1b464d9161ffeb687839aecb4317d16e535e69b2daf3e9fb2f61248d73790d0cd5e1882e198fa9ce37d7c4bc9dade40608219997706b79b5",
+          "sha256": "b43a949a2a50a8d127b85f1b52d011bf6064b7b28f997a1ad558bfd7c1a66ed9",
+          "sha1": "7d64bc8b191ef4a6dcf24d26cfd041fa4e773e93",
+          "md5": "d723bc72536261172d0e6f260f6b6443"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "star-music-protocol-wasm-js-0.1.0-SNAPSHOT.klib",
+          "url": "star-music-protocol-wasm-js-0.1.0-SNAPSHOT.klib",
+          "size": 300680,
+          "sha512": "eb0dabf3d1eeb09b1b464d9161ffeb687839aecb4317d16e535e69b2daf3e9fb2f61248d73790d0cd5e1882e198fa9ce37d7c4bc9dade40608219997706b79b5",
+          "sha256": "b43a949a2a50a8d127b85f1b52d011bf6064b7b28f997a1ad558bfd7c1a66ed9",
+          "sha1": "7d64bc8b191ef4a6dcf24d26cfd041fa4e773e93",
+          "md5": "d723bc72536261172d0e6f260f6b6443"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "star-music-protocol-wasm-js-0.1.0-SNAPSHOT-sources.jar",
+          "url": "star-music-protocol-wasm-js-0.1.0-SNAPSHOT-sources.jar",
+          "size": 10728,
+          "sha512": "6eac2ab6218cb88dd16fd3f02f8daf3f6ceaf1d0b2d0ee8f9b2d6a648a17a3784b9942aafd985b8b8283031a7013009085fbc1fae59da4f19eb629d58b875258",
+          "sha256": "975496dcb17e5c1a0de55c6c72c5e8221ce75bb709068613843bb1f8802eecd0",
+          "sha1": "d3491d2eac0fa9f74c668342a5d3067f6e7e54bd",
+          "md5": "3cfa3e7e33ebc8e3d1e9384736822b4b"
+        }
+      ]
+    }
+  ]
+}

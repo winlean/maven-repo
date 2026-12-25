@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../star-music-protocol/0.1.0-SNAPSHOT/star-music-protocol-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "star-music-protocol",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "star-music-protocol-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "star-music-protocol-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 643981,
+          "sha512": "0dc65d64a5489f739274727924b0c426bdf2de602f7148dc47542e5054a629ef2779ec774adf4c3b60c0c6f1f11c36e7399fda7d827f25166ef46055e2340c53",
+          "sha256": "973213825ea39529d0ba71ec4fc8e183322585592762dbb20b8ea1b672379558",
+          "sha1": "2999cfb0d0da907524726e8124e2ae60a3db3f7c",
+          "md5": "d8d2093f0000441f7cff7cdf11fad455"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "star-music-protocol-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "star-music-protocol-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 643981,
+          "sha512": "0dc65d64a5489f739274727924b0c426bdf2de602f7148dc47542e5054a629ef2779ec774adf4c3b60c0c6f1f11c36e7399fda7d827f25166ef46055e2340c53",
+          "sha256": "973213825ea39529d0ba71ec4fc8e183322585592762dbb20b8ea1b672379558",
+          "sha1": "2999cfb0d0da907524726e8124e2ae60a3db3f7c",
+          "md5": "d8d2093f0000441f7cff7cdf11fad455"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "star-music-protocol-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "url": "star-music-protocol-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "size": 10728,
+          "sha512": "6eac2ab6218cb88dd16fd3f02f8daf3f6ceaf1d0b2d0ee8f9b2d6a648a17a3784b9942aafd985b8b8283031a7013009085fbc1fae59da4f19eb629d58b875258",
+          "sha256": "975496dcb17e5c1a0de55c6c72c5e8221ce75bb709068613843bb1f8802eecd0",
+          "sha1": "d3491d2eac0fa9f74c668342a5d3067f6e7e54bd",
+          "md5": "3cfa3e7e33ebc8e3d1e9384736822b4b"
+        }
+      ]
+    }
+  ]
+}

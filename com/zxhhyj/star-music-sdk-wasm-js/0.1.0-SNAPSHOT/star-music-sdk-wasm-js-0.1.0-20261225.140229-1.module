@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../star-music-sdk/0.1.0-SNAPSHOT/star-music-sdk-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "star-music-sdk",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "star-music-protocol",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "star-music-sdk-wasm-js-0.1.0-SNAPSHOT.klib",
+          "url": "star-music-sdk-wasm-js-0.1.0-SNAPSHOT.klib",
+          "size": 66177,
+          "sha512": "b40e6b83e20163e702534cc9583f920a52e885370a768139b91040413779d13522a5eab0748b603f84929968e6ff3442f038d844d6b7aca8fe4b0e0b460dc233",
+          "sha256": "4ae4a42332d747dd68ff1d87dc3a9055d57ed938a492a3c43fe11a45d9c006d3",
+          "sha1": "805cfc9635578a652b8f92be93d408aa6c9f700b",
+          "md5": "f962ae08edd39735c74c7f9058d1cc9d"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "star-music-protocol",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "star-music-sdk-wasm-js-0.1.0-SNAPSHOT.klib",
+          "url": "star-music-sdk-wasm-js-0.1.0-SNAPSHOT.klib",
+          "size": 66177,
+          "sha512": "b40e6b83e20163e702534cc9583f920a52e885370a768139b91040413779d13522a5eab0748b603f84929968e6ff3442f038d844d6b7aca8fe4b0e0b460dc233",
+          "sha256": "4ae4a42332d747dd68ff1d87dc3a9055d57ed938a492a3c43fe11a45d9c006d3",
+          "sha1": "805cfc9635578a652b8f92be93d408aa6c9f700b",
+          "md5": "f962ae08edd39735c74c7f9058d1cc9d"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "star-music-sdk-wasm-js-0.1.0-SNAPSHOT-sources.jar",
+          "url": "star-music-sdk-wasm-js-0.1.0-SNAPSHOT-sources.jar",
+          "size": 16175,
+          "sha512": "a6f34b3e83942b07beda5452ea9171c39e6c9a974c9064fd11d5727f64a3f91eaf69939b2a1403ac9c8068a89e2477849ed4b868afb8fd931710045bd9a1e6b3",
+          "sha256": "dc53d2febd040a2df9e444149d649af34adb22df96f900ea02f5b97ed5ffc1d2",
+          "sha1": "179b461b0ce6ed6f1274c7c09d284ddeb3ea0617",
+          "md5": "968f9d54297701bbf1fbe3233d880cee"
+        }
+      ]
+    }
+  ]
+}
