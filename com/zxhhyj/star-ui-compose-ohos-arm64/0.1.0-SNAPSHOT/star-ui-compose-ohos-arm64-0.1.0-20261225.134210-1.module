@@ -1,0 +1,202 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../star-ui-compose-ohos/0.1.0-SNAPSHOT/star-ui-compose-ohos-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "star-ui-compose-ohos",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "ohosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "star-ui-tokens-ohos",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2-0.2.0-04"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2-0.2.0-04"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation",
+          "version": {
+            "requires": "1.12.2-0.2.0-04"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.2-0.2.0-04"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.12.2-0.2.0-04"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21-0.2.0-01"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0-0.1.0-07"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "compose-ohosArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "star-ui-compose-ohos-arm64-0.1.0-SNAPSHOT.klib",
+          "size": 777998,
+          "sha512": "e0213c2830956a3a0e1dbaba67d4b2a14dad4fe61e58b3ff13e6b8288a16c4e84752890f400d356ba2f058ff3833a3dab7eb1a72cf72aa61f1c7f3d689b0db4c",
+          "sha256": "2f47fcbe046074c79bf048cda770d62bd99e73c8306670e8cc37b7255750de12",
+          "sha1": "8432ad8de4ab50ec23d7c521c7d462712a5febd0",
+          "md5": "7af0260364a9e89a7844c343672b5f17"
+        }
+      ]
+    },
+    {
+      "name": "ohosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "compose-ohosarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "star-ui-compose-ohos-arm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 116954,
+          "sha512": "3fe1f421f016c14b19cda142b3105c676e19abebc2c0a4fdb5519d38603f095b28d88851aa357c6525db49a0fa3c8fb9907d4c6b8e32495c181be3ae87ec3b8d",
+          "sha256": "99346ee279cc51481c7aa53cb010fbd5f0aba7719969dd52e972866a1ea5745f",
+          "sha1": "58d22406c8e3d118c299909cf440f065c8c35841",
+          "md5": "dbb33774783370b1a304df057106e75e"
+        }
+      ]
+    },
+    {
+      "name": "ohosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "star-ui-tokens-ohos",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2-0.2.0-04"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.2-0.2.0-04"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation",
+          "version": {
+            "requires": "1.12.2-0.2.0-04"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.2-0.2.0-04"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.12.2-0.2.0-04"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21-0.2.0-01"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0-0.1.0-07"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "compose-0.1.0-SNAPSHOT.kotlin_resources.zip",
+          "url": "star-ui-compose-ohos-arm64-0.1.0-SNAPSHOT-kotlin_resources.kotlin_resources.zip",
+          "size": 2598,
+          "sha512": "0bcb857cdad3d85d4483fb7c2970d377d0f530851885cd59969bc59a64f4286f4997c1488e1433bc78ac8076bfbf111210c492ebbb668f3351e173e9ef5740ed",
+          "sha256": "590900f544b9a7d7bffe72b75d5b47a72b0c2b652218b3725b73d76c3402b624",
+          "sha1": "89b695ce72d87278ae0efe6bdb65ecb8f988309c",
+          "md5": "af30cf74f175e31f0959a9d66c0c1edf"
+        }
+      ]
+    }
+  ]
+}

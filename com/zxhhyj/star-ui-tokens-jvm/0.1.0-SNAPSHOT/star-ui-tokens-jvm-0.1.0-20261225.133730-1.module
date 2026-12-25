@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../star-ui-tokens/0.1.0-SNAPSHOT/star-ui-tokens-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "star-ui-tokens",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tokens-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "star-ui-tokens-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 55616,
+          "sha512": "febcf4a46b320699f3ff892b4dc531a5a85e1fab9d35d23a74dce3600eb56a2151126758efbb1971b56ca1556415db8936bcd146459cc7381e0fd9f5305448c7",
+          "sha256": "a4f7637e71d8efd0afb9a67d9be91a40b304b0dc11cd4e1e6580ace068d4a1b1",
+          "sha1": "1f2dcd2e45c0944a4fea11a34193c7b94a4a35f5",
+          "md5": "0d29d91519aeedae8fa80f38bb3cb02e"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tokens-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "star-ui-tokens-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 55616,
+          "sha512": "febcf4a46b320699f3ff892b4dc531a5a85e1fab9d35d23a74dce3600eb56a2151126758efbb1971b56ca1556415db8936bcd146459cc7381e0fd9f5305448c7",
+          "sha256": "a4f7637e71d8efd0afb9a67d9be91a40b304b0dc11cd4e1e6580ace068d4a1b1",
+          "sha1": "1f2dcd2e45c0944a4fea11a34193c7b94a4a35f5",
+          "md5": "0d29d91519aeedae8fa80f38bb3cb02e"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "tokens-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "url": "star-ui-tokens-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "size": 14858,
+          "sha512": "46df3f04d11a9313b1fb812542961a9af7059566b2388f958c8af1964083f20b44501c2d335fd89c1b38ef2a6b74582df69d441506d54939f98d552a30c4d99f",
+          "sha256": "41a05102270c8ec77f6f8d2c5d0c4106893acfa72f6d46ca6218edf39190abe9",
+          "sha1": "93edb4b8f2ecdf4615f127385bfec57f381e845d",
+          "md5": "7c78e9c5485bf1d2801b1f1fcd919780"
+        }
+      ]
+    }
+  ]
+}

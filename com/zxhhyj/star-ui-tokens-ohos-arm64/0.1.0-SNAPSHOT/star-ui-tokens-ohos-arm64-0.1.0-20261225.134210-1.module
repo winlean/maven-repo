@@ -1,0 +1,72 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../star-ui-tokens-ohos/0.1.0-SNAPSHOT/star-ui-tokens-ohos-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "star-ui-tokens-ohos",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "ohosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21-0.2.0-01"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tokens-ohosArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "star-ui-tokens-ohos-arm64-0.1.0-SNAPSHOT.klib",
+          "size": 48952,
+          "sha512": "c310933b542ab7c89a378ace2f1a9bfbfc48be8702aac506c9fc16c8e6c2222b0694d84350d312f28d93a3aa712f715831d73342ea0dab0d581f324722542bca",
+          "sha256": "585006ec09203c5736be8f4412c31c13020f4fa09db58e2dbb4ee1949327c261",
+          "sha1": "8e24b15874e17f1d0ca7da8344750c9383233cff",
+          "md5": "13a694fa14747671e4b650aec1956c59"
+        }
+      ]
+    },
+    {
+      "name": "ohosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "tokens-ohosarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "star-ui-tokens-ohos-arm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 8735,
+          "sha512": "a3411e7726d51cd2fa5b065c1bf87467d2a2331f99bf5faec33433b86202b7001b3665b75d5d820b83994def05510f6ea632797c0cfd813077798495ac10cb7c",
+          "sha256": "8b5374b1f6e9900c482985143839c7cbd2edaf873afd2c42f8de679c1dea7d15",
+          "sha1": "95244a9910ed78c1c539c4c2a8f18e7addbf60ac",
+          "md5": "65e2073fdf5dd2fba2aa2eec337eb3f9"
+        }
+      ]
+    }
+  ]
+}

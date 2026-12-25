@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../star-ui-tokens/0.1.0-SNAPSHOT/star-ui-tokens-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "star-ui-tokens",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tokens-wasm-js-0.1.0-SNAPSHOT.klib",
+          "url": "star-ui-tokens-wasm-js-0.1.0-SNAPSHOT.klib",
+          "size": 46916,
+          "sha512": "632cd88b5669a4b45bc0e2652e7970081ad63c82276d6c6e94e8f12b16f57e4877677d97f6e4a3a19677214b4d4494d683bb8e5307dffe47d1289d6fdb2abdb9",
+          "sha256": "0dec645bf18fbba6cbe6fd73bd22b4d38df8fc82863ccbf0220627aaf7d8aaed",
+          "sha1": "2d6cee93f44f42399bd6e4e68cd9d1e0c1a64049",
+          "md5": "5ec4092b2032034e99c9b06af35d3f78"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tokens-wasm-js-0.1.0-SNAPSHOT.klib",
+          "url": "star-ui-tokens-wasm-js-0.1.0-SNAPSHOT.klib",
+          "size": 46916,
+          "sha512": "632cd88b5669a4b45bc0e2652e7970081ad63c82276d6c6e94e8f12b16f57e4877677d97f6e4a3a19677214b4d4494d683bb8e5307dffe47d1289d6fdb2abdb9",
+          "sha256": "0dec645bf18fbba6cbe6fd73bd22b4d38df8fc82863ccbf0220627aaf7d8aaed",
+          "sha1": "2d6cee93f44f42399bd6e4e68cd9d1e0c1a64049",
+          "md5": "5ec4092b2032034e99c9b06af35d3f78"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "tokens-wasm-js-0.1.0-SNAPSHOT-sources.jar",
+          "url": "star-ui-tokens-wasm-js-0.1.0-SNAPSHOT-sources.jar",
+          "size": 8735,
+          "sha512": "a3411e7726d51cd2fa5b065c1bf87467d2a2331f99bf5faec33433b86202b7001b3665b75d5d820b83994def05510f6ea632797c0cfd813077798495ac10cb7c",
+          "sha256": "8b5374b1f6e9900c482985143839c7cbd2edaf873afd2c42f8de679c1dea7d15",
+          "sha1": "95244a9910ed78c1c539c4c2a8f18e7addbf60ac",
+          "md5": "65e2073fdf5dd2fba2aa2eec337eb3f9"
+        }
+      ]
+    }
+  ]
+}
