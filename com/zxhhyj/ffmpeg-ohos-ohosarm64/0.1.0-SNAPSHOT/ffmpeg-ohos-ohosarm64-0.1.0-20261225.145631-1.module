@@ -1,0 +1,81 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../ffmpeg-ohos/0.1.0-SNAPSHOT/ffmpeg-ohos-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "ffmpeg-ohos",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "ohosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21-0.2.0-01"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ffmpeg-ohos-ohosArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "ffmpeg-ohos-ohosarm64-0.1.0-SNAPSHOT.klib",
+          "size": 43335,
+          "sha512": "e5a7b62c8cda7f9b650aa82b26492cf18d22179ae007bb1a11ceea46f0f9ac474e7657b5aa7eed0ff9c68c3e7c32eb8ffe46a6ef6bbe51f864a41d32367e7b3a",
+          "sha256": "f53de3b15198557c2888d5425d6757abd1a5aa722eef90ec9b7c6dda0d400e6f",
+          "sha1": "b467ddacfe5adbdba3d7a89c743a0066d720a749",
+          "md5": "e875f78a059b35fa5afbd9b2ad881077"
+        },
+        {
+          "name": "ffmpeg-ohos-ohosArm64Cinterop-ffmpegbridgeMain-0.1.0-SNAPSHOT.klib",
+          "url": "ffmpeg-ohos-ohosarm64-0.1.0-SNAPSHOT-cinterop-ffmpegbridge.klib",
+          "size": 1435089,
+          "sha512": "732c795b66d6764f51ddeac545b82604c125a4dc2660f31f7ce7dcf93a02f2518c25bc5fdb4867f6332162ae226e951a0d19839b407384fe68df409092546bf6",
+          "sha256": "7cfbe3165d4349120afd1564db7cdbfd5ed96a2c32d108d301d086e22b47f925",
+          "sha1": "d31d693cef5df62999301789bcac4ec7e2c2ec15",
+          "md5": "1db43c3704eddefd8185f00cd549e493"
+        }
+      ]
+    },
+    {
+      "name": "ohosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "ffmpeg-ohos-ohosarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "ffmpeg-ohos-ohosarm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 19842,
+          "sha512": "7ad766a5134fe0c18cffc4f63cca1195fb7e0e5842623b5fb155c7ee85aaf0a8c215b32695988b6ddbb86838641837ad1a6eec20fc865c785a719015a354d8bc",
+          "sha256": "1e25d30ee3055f45eff96f5e243acbe8c9cc8f7752a07a270a6c72bacbe226a7",
+          "sha1": "96a188a92a29f9f0979678ef5792b7df0f3e6efc",
+          "md5": "eea89b923feae7274dc9985c826e7537"
+        }
+      ]
+    }
+  ]
+}

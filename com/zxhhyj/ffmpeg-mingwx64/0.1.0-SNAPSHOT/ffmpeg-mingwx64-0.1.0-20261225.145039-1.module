@@ -1,0 +1,81 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../ffmpeg/0.1.0-SNAPSHOT/ffmpeg-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "ffmpeg",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ffmpeg-mingwX64Main-0.1.0-SNAPSHOT.klib",
+          "url": "ffmpeg-mingwx64-0.1.0-SNAPSHOT.klib",
+          "size": 43315,
+          "sha512": "d8915af2f92349c3d5a8989576e1232de4327ecec05febfbc2b217a2908bb449f28b69a20706e77bcc0715d6a708f819ea3d3e2400a65538421436e88b7299f9",
+          "sha256": "c4a8dbe3f8f9fc384b7ba3046eb483cc8f9fced2223b00431d301aef41b08c17",
+          "sha1": "b2aabde70a572b073ab7855cd53f166476ec8d2d",
+          "md5": "826e14e123e21556fef1481c5690420e"
+        },
+        {
+          "name": "ffmpeg-mingwX64Cinterop-ffmpegbridgeMain-0.1.0-SNAPSHOT.klib",
+          "url": "ffmpeg-mingwx64-0.1.0-SNAPSHOT-cinterop-ffmpegbridge.klib",
+          "size": 1400701,
+          "sha512": "203c4a269869a327c989b4ae3aa84e8d390f197a386b55a07cf33f52df29d1fc4936f6eccb2d29626cd44ca94e346e751f0565d3cc0efabbd274f9f3e7d865ed",
+          "sha256": "73718422f8b11c0dbd091fd8bc1a1f27c9d5395ade5a5c531936dd7be3553143",
+          "sha1": "4757468509247ce1b2ff6a26138732d5b216b423",
+          "md5": "2da549f723d22d226ec5b12c4455613f"
+        }
+      ]
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "ffmpeg-mingwx64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "ffmpeg-mingwx64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 19812,
+          "sha512": "d928524fc777b7e85e96f7d32e428083fd5425e8a528ed942418e9ebf8ad6f8c60f8e33fb317cbb632c68e81b47a2fd0a409a53b3654d65cdc439df2d17689e1",
+          "sha256": "7d9fb87f30c0aee39c131909803cf026c4593c57023314db30974401598c2035",
+          "sha1": "f21f92adda9fd4c5e7ce8cf50495909b012de663",
+          "md5": "ffaba7f606ffcc3e1bfc3c6651fdd293"
+        }
+      ]
+    }
+  ]
+}

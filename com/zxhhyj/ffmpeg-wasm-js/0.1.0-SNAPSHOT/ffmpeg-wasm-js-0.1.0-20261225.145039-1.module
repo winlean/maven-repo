@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../ffmpeg/0.1.0-SNAPSHOT/ffmpeg-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "ffmpeg",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ffmpeg-wasm-js-0.1.0-SNAPSHOT.klib",
+          "url": "ffmpeg-wasm-js-0.1.0-SNAPSHOT.klib",
+          "size": 43755,
+          "sha512": "93d0c1251d493afb39f8f0aa6e83a7c10e4416fda75668ec94179e542a1401ee4ca15d387348fb50b21752d604d7664a3f9ef57484c0e03ec3eca866697ece2c",
+          "sha256": "fa53f9f2dbbe2714e5992ffd442c233cb6e39cfefa91b8ea9d8e0f7f76fe5da1",
+          "sha1": "a1f1c3d8a583e1f5cd911995a34632f5d14bd66a",
+          "md5": "b004112ec9a42b0c2aee3044afa35e62"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ffmpeg-wasm-js-0.1.0-SNAPSHOT.klib",
+          "url": "ffmpeg-wasm-js-0.1.0-SNAPSHOT.klib",
+          "size": 43755,
+          "sha512": "93d0c1251d493afb39f8f0aa6e83a7c10e4416fda75668ec94179e542a1401ee4ca15d387348fb50b21752d604d7664a3f9ef57484c0e03ec3eca866697ece2c",
+          "sha256": "fa53f9f2dbbe2714e5992ffd442c233cb6e39cfefa91b8ea9d8e0f7f76fe5da1",
+          "sha1": "a1f1c3d8a583e1f5cd911995a34632f5d14bd66a",
+          "md5": "b004112ec9a42b0c2aee3044afa35e62"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "ffmpeg-wasm-js-0.1.0-SNAPSHOT-sources.jar",
+          "url": "ffmpeg-wasm-js-0.1.0-SNAPSHOT-sources.jar",
+          "size": 18549,
+          "sha512": "99352a4dcca44feda2e90d2df7037fd144f235bf1b210e4fc962540e7da67dabe4f6ac9ff86d37b63524118e1f8274efaebaff53a0a4ce72b6924fd99cbd701b",
+          "sha256": "2b58c7894edbe18df1fae31862989aba27fa23c478f2651d67ad05691f8af6df",
+          "sha1": "ba7a13cd929931a3fefa4e4928a2b9ea93a0586e",
+          "md5": "1ff2fe22ae759f0611085ec21b1d718c"
+        }
+      ]
+    }
+  ]
+}
