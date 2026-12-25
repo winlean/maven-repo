@@ -1,0 +1,48 @@
+name: Delete Maven Version
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version directory to remove (e.g. 0.1.0-SNAPSHOT or 0.1.0-alpha.1)'
+        required: true
+        type: string
+      artifact:
+        description: 'Target coordinate: all, groupId:artifactId, or wildcard like com.zxhhyj:storm-*'
+        required: true
+        default: 'all'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maven-repo-write
+  cancel-in-progress: false
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Delete version and update metadata
+        run: |
+          python3 scripts/manage_static_maven.py delete \
+            --repo-dir . \
+            --version "${{ inputs.version }}" \
+            --artifact "${{ inputs.artifact }}"
+          python3 scripts/manage_static_maven.py index --repo-dir .
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "Delete ${{ inputs.artifact }}:${{ inputs.version }}"
+          git push
