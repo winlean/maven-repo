@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-core/0.1.0-SNAPSHOT/storm-core-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-core",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-core-linuxArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-core-linuxarm64-0.1.0-SNAPSHOT.klib",
+          "size": 581899,
+          "sha512": "35d7a8d8cfef57763ba9e4399b3971c61bbf525c0346f6ab545777cec6612280de445b4059da2414cc34812833740a6be21cb6146371923e987cdef7451dd24e",
+          "sha256": "87a58b705b4d8f10e000740f8ae851c8edcadae928127274d0d7d5aeb1f24c86",
+          "sha1": "68a8ba0e8539056827ca11440e1b069e92f6e5a5",
+          "md5": "df8f361a14d583e79502aa5842c57c5c"
+        }
+      ]
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-core-linuxarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-core-linuxarm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 150612,
+          "sha512": "bc0f9e1388c857a677b963ea628769946d8b961af4041b98200b3fd8ded96156a0bfc14af71106fef55d4cd4f325c5798d8b594cc1d5c8ab83fe0d72247c87cc",
+          "sha256": "7641582d32ae40ecafdab8f58d2b73fd1ac39e2e50b2af0bf85577f31f21aed5",
+          "sha1": "d9435216e9d4503a24bbfbc8bcb88b3082a24a86",
+          "md5": "db29bdc901016a0587c0a8bcf414500d"
+        }
+      ]
+    }
+  ]
+}

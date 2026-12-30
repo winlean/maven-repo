@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-core-ohos/0.1.0-SNAPSHOT/storm-core-ohos-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-core-ohos",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "ohosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0-0.1.0-07"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0-0.1.0-07"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21-0.2.0-01"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-core-ohos-ohosArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-core-ohos-ohosarm64-0.1.0-SNAPSHOT.klib",
+          "size": 581909,
+          "sha512": "995a330f2b6f487d17999b4341765c35020b73a3327b9e260daba71ed803200093b8268b2d7ad77f2505b2438b952a0c73428fac9b37f96e9b1bab35c2b1a0ba",
+          "sha256": "6dfa6fc7380bab12b4d6c19a2c5a186f07caf4def222d0bb21bef2e13ab40042",
+          "sha1": "8cfd90046c8b811faf05d6d6c503ee47eea66f9c",
+          "md5": "681239263acca7fbb1d076bdd4f385c1"
+        }
+      ]
+    },
+    {
+      "name": "ohosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-core-ohos-ohosarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-core-ohos-ohosarm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 150612,
+          "sha512": "bc0f9e1388c857a677b963ea628769946d8b961af4041b98200b3fd8ded96156a0bfc14af71106fef55d4cd4f325c5798d8b594cc1d5c8ab83fe0d72247c87cc",
+          "sha256": "7641582d32ae40ecafdab8f58d2b73fd1ac39e2e50b2af0bf85577f31f21aed5",
+          "sha1": "d9435216e9d4503a24bbfbc8bcb88b3082a24a86",
+          "md5": "db29bdc901016a0587c0a8bcf414500d"
+        }
+      ]
+    }
+  ]
+}

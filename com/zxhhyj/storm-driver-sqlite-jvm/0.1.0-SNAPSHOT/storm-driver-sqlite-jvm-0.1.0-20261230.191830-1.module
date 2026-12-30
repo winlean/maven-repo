@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-driver-sqlite/0.1.0-SNAPSHOT/storm-driver-sqlite-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-driver-sqlite",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-sqlite-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "storm-driver-sqlite-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 125481,
+          "sha512": "ba060137a4ceadfe143871fca2fe0a1bc9ad89c704a90465452e9cf3b34ee0484ede0ab53d73367356af7d81a10de34b7bb091d6e45f5862fb898f7233f92fb0",
+          "sha256": "fa9298e62f79962b3fc385b38f069af203a471c2ce3e431de44e6fd07bbed6f9",
+          "sha1": "576c8fec76afc93fe4425c0f08c4958c7c6ce49f",
+          "md5": "4550c42ff3de2bd75f224bce5cec7f29"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-sqlite-jvm-0.1.0-SNAPSHOT.jar",
+          "url": "storm-driver-sqlite-jvm-0.1.0-SNAPSHOT.jar",
+          "size": 125481,
+          "sha512": "ba060137a4ceadfe143871fca2fe0a1bc9ad89c704a90465452e9cf3b34ee0484ede0ab53d73367356af7d81a10de34b7bb091d6e45f5862fb898f7233f92fb0",
+          "sha256": "fa9298e62f79962b3fc385b38f069af203a471c2ce3e431de44e6fd07bbed6f9",
+          "sha1": "576c8fec76afc93fe4425c0f08c4958c7c6ce49f",
+          "md5": "4550c42ff3de2bd75f224bce5cec7f29"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "storm-driver-sqlite-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-driver-sqlite-jvm-0.1.0-SNAPSHOT-sources.jar",
+          "size": 19927,
+          "sha512": "d7ea9b81fa4e510003a5b2131416de593f21b7162cdff6b594212eb63adb8bb0a247718b690b6db49a8bead17843ef2867c4e1703af9dde88399eb24c98446d1",
+          "sha256": "a135e94f9b76e485516acd78f680ad0e9aa3470c27723268ac0838b9418452d3",
+          "sha1": "cee47e690a51d14c53fde36c9afc91fbfa031981",
+          "md5": "af3c4229de4108e93d62c3680de9fc21"
+        }
+      ]
+    }
+  ]
+}

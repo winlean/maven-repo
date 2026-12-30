@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-client/0.1.0-SNAPSHOT/storm-client-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-client",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-client.aar",
+          "url": "storm-client-android-0.1.0-SNAPSHOT.aar",
+          "size": 21414,
+          "sha512": "c77b16b2a51561abb22096e293842e10a97fef33975c769f518ede564d5374e4d90efcb24f2b0ff1f3f3ebb38169afbf186a60d4b789202ffde8b658af9bcb7c",
+          "sha256": "93e94340ef011da37c23a7d1c71ff84c14c0b10142b3115088bdbee9a99878a0",
+          "sha1": "12198393d1ef6eade1c21e89bca2dab81e20089d",
+          "md5": "4cb2cfe85d8378285a06863b62f6a360"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-client.aar",
+          "url": "storm-client-android-0.1.0-SNAPSHOT.aar",
+          "size": 21414,
+          "sha512": "c77b16b2a51561abb22096e293842e10a97fef33975c769f518ede564d5374e4d90efcb24f2b0ff1f3f3ebb38169afbf186a60d4b789202ffde8b658af9bcb7c",
+          "sha256": "93e94340ef011da37c23a7d1c71ff84c14c0b10142b3115088bdbee9a99878a0",
+          "sha1": "12198393d1ef6eade1c21e89bca2dab81e20089d",
+          "md5": "4cb2cfe85d8378285a06863b62f6a360"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "storm-client-android-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-client-android-0.1.0-SNAPSHOT-sources.jar",
+          "size": 6093,
+          "sha512": "b7d43247d129b7dcf29d8360689e2c5ecb0c0a8d47fe91877b51b8c7b47b97f88a2c5cd33ab3f1d3cd2086b377e508d5df205a38fd0fad5514fe2e366eda1170",
+          "sha256": "b94ac1eb86f2f203700fa51d341041bb8dda05553c226169b74c985e3c51907f",
+          "sha1": "5f5cf6e7d3073c56ddb24f645c53161052f35020",
+          "md5": "442b2e93a977813306422dc1ec5223cf"
+        }
+      ]
+    }
+  ]
+}

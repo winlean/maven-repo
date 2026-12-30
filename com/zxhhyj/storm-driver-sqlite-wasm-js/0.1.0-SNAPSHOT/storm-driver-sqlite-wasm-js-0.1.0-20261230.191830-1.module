@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-driver-sqlite/0.1.0-SNAPSHOT/storm-driver-sqlite-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-driver-sqlite",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-sqlite-wasm-js-0.1.0-SNAPSHOT.klib",
+          "url": "storm-driver-sqlite-wasm-js-0.1.0-SNAPSHOT.klib",
+          "size": 62452,
+          "sha512": "26e32a3a5a13bc024cf0ed5412a912fe627aff4a15feba15a981b1532cbd0067cc4576863e12d0d4818fbb3b787f76e9f3eec40a51ca3de9d1e6c26c417e7a83",
+          "sha256": "d690c572cc00cc00ea7021703482d315a30034fcbf606f9696e774d76c773b61",
+          "sha1": "2efa1e463ef03a99496ab32a78df752030fdcc0a",
+          "md5": "1811bb8e76a8bef10ac7824e13284143"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-sqlite-wasm-js-0.1.0-SNAPSHOT.klib",
+          "url": "storm-driver-sqlite-wasm-js-0.1.0-SNAPSHOT.klib",
+          "size": 62452,
+          "sha512": "26e32a3a5a13bc024cf0ed5412a912fe627aff4a15feba15a981b1532cbd0067cc4576863e12d0d4818fbb3b787f76e9f3eec40a51ca3de9d1e6c26c417e7a83",
+          "sha256": "d690c572cc00cc00ea7021703482d315a30034fcbf606f9696e774d76c773b61",
+          "sha1": "2efa1e463ef03a99496ab32a78df752030fdcc0a",
+          "md5": "1811bb8e76a8bef10ac7824e13284143"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "storm-driver-sqlite-wasm-js-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-driver-sqlite-wasm-js-0.1.0-SNAPSHOT-sources.jar",
+          "size": 20126,
+          "sha512": "0a2c82d48906a780d978b3830d76bb19a9daa6ead17463f8fde7a22972de3bdc014cf6e57a2c724cad6ce0cca386cd730189bc3fc732a63c3a3e19b4fc77738c",
+          "sha256": "572a19308ee3f64c5c3c3df96b81c32d6c9b172a3b35b9aefcf7d536d20cb9cd",
+          "sha1": "2a4d0782dd7f250cc13cd18942b73371f39c6806",
+          "md5": "e3f40272c6e2d2621211700ff5f469f9"
+        }
+      ]
+    }
+  ]
+}

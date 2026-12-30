@@ -3,38 +3,38 @@
   <groupId>com.zxhhyj</groupId>
   <artifactId>storm-driver-androidx-sqlite-android</artifactId>
   <versioning>
-    <lastUpdated>20261230152600</lastUpdated>
+    <lastUpdated>20261230191830</lastUpdated>
     <snapshot>
-      <timestamp>20261230.152600</timestamp>
+      <timestamp>20261230.191830</timestamp>
       <buildNumber>1</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
-        <extension>pom</extension>
-        <value>0.1.0-20261230.152600-1</value>
-        <updated>20261230152600</updated>
-      </snapshotVersion>
-      <snapshotVersion>
         <classifier>javadoc</classifier>
         <extension>jar</extension>
-        <value>0.1.0-20261230.152600-1</value>
-        <updated>20261230152600</updated>
-      </snapshotVersion>
-      <snapshotVersion>
-        <extension>aar</extension>
-        <value>0.1.0-20261230.152600-1</value>
-        <updated>20261230152600</updated>
+        <value>0.1.0-20261230.191830-1</value>
+        <updated>20261230191830</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.1.0-20261230.152600-1</value>
-        <updated>20261230152600</updated>
+        <value>0.1.0-20261230.191830-1</value>
+        <updated>20261230191830</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>0.1.0-20261230.191830-1</value>
+        <updated>20261230191830</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>aar</extension>
+        <value>0.1.0-20261230.191830-1</value>
+        <updated>20261230191830</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>module</extension>
-        <value>0.1.0-20261230.152600-1</value>
-        <updated>20261230152600</updated>
+        <value>0.1.0-20261230.191830-1</value>
+        <updated>20261230191830</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

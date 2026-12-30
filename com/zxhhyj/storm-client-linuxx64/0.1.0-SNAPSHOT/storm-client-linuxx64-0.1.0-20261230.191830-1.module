@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-client/0.1.0-SNAPSHOT/storm-client-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-client",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-client-linuxX64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-client-linuxx64-0.1.0-SNAPSHOT.klib",
+          "size": 23801,
+          "sha512": "246746ba4a6f32135f45b400a6ba3b3b9f68aa9172a60bd1e27fa02b459853a78e4a32923487db30052091bdaf19f8bddf78408fc031cedc3ac09ff07702df9f",
+          "sha256": "f3f3f48dbe4f02b200d4d888e921d52d84fdfc7cc3e25cada5850dd748ef7298",
+          "sha1": "8a7c8abce3d77ad946409c9b9f1293473dcc5a66",
+          "md5": "7cd8ef22ab5ae68b8a2d66575359eeff"
+        }
+      ]
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-client-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-client-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 6093,
+          "sha512": "b7d43247d129b7dcf29d8360689e2c5ecb0c0a8d47fe91877b51b8c7b47b97f88a2c5cd33ab3f1d3cd2086b377e508d5df205a38fd0fad5514fe2e366eda1170",
+          "sha256": "b94ac1eb86f2f203700fa51d341041bb8dda05553c226169b74c985e3c51907f",
+          "sha1": "5f5cf6e7d3073c56ddb24f645c53161052f35020",
+          "md5": "442b2e93a977813306422dc1ec5223cf"
+        }
+      ]
+    }
+  ]
+}

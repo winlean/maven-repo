@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-core/0.1.0-SNAPSHOT/storm-core-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-core",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-core.aar",
+          "url": "storm-core-android-0.1.0-SNAPSHOT.aar",
+          "size": 786981,
+          "sha512": "52597a15babaef22b431c900885bd5e27ea857147bbcdd38fd1d439bbf34227979da1f59fc57efce3d6d75f61267b149907b565fc00df5351025e4f2f39ad916",
+          "sha256": "7f9288a12d6fd208d2703668874f22e703da3b8cf420167599b30583825a35c0",
+          "sha1": "81ba4552303ca3e5fbb8055c92043b220846cb07",
+          "md5": "26e01dd2d9a10f7acbdcef7dd66fd658"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-core.aar",
+          "url": "storm-core-android-0.1.0-SNAPSHOT.aar",
+          "size": 786981,
+          "sha512": "52597a15babaef22b431c900885bd5e27ea857147bbcdd38fd1d439bbf34227979da1f59fc57efce3d6d75f61267b149907b565fc00df5351025e4f2f39ad916",
+          "sha256": "7f9288a12d6fd208d2703668874f22e703da3b8cf420167599b30583825a35c0",
+          "sha1": "81ba4552303ca3e5fbb8055c92043b220846cb07",
+          "md5": "26e01dd2d9a10f7acbdcef7dd66fd658"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "storm-core-android-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-core-android-0.1.0-SNAPSHOT-sources.jar",
+          "size": 150452,
+          "sha512": "616cd11dbfa1deba6987edbcee407b8ffa3fc4c36ffa6c146b3dd1a866ac9b1c5766a9e02cf27b84018545568397f0f71082781d637c6c0c57e2a3dd78d1efec",
+          "sha256": "3c11e24dc6ff773f47d10a6bfa42248df550bdcc61bcb5b13c694590e2a92101",
+          "sha1": "933b3db769c5db2b4c8bae562298a31a3b2196e3",
+          "md5": "417cbb99d26c024c25b2631b86bce852"
+        }
+      ]
+    }
+  ]
+}

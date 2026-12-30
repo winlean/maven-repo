@@ -1,0 +1,86 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../storm-driver-sqlite/0.1.0-SNAPSHOT/storm-driver-sqlite-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "storm-driver-sqlite",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "storm-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "storm-driver-sqlite-linuxX64Main-0.1.0-SNAPSHOT.klib",
+          "url": "storm-driver-sqlite-linuxx64-0.1.0-SNAPSHOT.klib",
+          "size": 67737,
+          "sha512": "cbb2a763ba229c4c0c6283a924d6aacd7996a393f7d25ffd2f3073c20791950e63fcec212c8de81ec4d6295e801f545a0e5c77360af4f1448fd85755eb08fe44",
+          "sha256": "3c29c109e47e96fdb8efae49ca2d55bb9078dbaa32193ee88ff6d701448f5db8",
+          "sha1": "599fe3a16bdae3d93db22851c9faca83b63c641e",
+          "md5": "e1785e0a850fcaa4805c9808dc7fb387"
+        }
+      ]
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "storm-driver-sqlite-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "storm-driver-sqlite-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 19935,
+          "sha512": "ef35bab4d6c5caf3070b5ccad30316173ed4e7b1ad2e5cc0206f3f41c2957d7bad5ffbca7621bd1ef89c56e8d93628651e2c1ff96e11b03cc8064ca7b63a538b",
+          "sha256": "a8cb196b2daea42ca01077dc6120fc53d7521291369d32b252eb91855f6cf621",
+          "sha1": "7ee69ab5b4767e58bbfb170cda763c856acc51d0",
+          "md5": "885501cb6e4cdea1b63b21e06fdf712f"
+        }
+      ]
+    }
+  ]
+}
