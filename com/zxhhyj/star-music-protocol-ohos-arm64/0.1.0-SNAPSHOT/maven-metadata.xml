@@ -3,32 +3,32 @@
   <groupId>com.zxhhyj</groupId>
   <artifactId>star-music-protocol-ohos-arm64</artifactId>
   <versioning>
-    <lastUpdated>20261225140947</lastUpdated>
+    <lastUpdated>20261230153218</lastUpdated>
     <snapshot>
-      <timestamp>20261225.140947</timestamp>
+      <timestamp>20261230.153218</timestamp>
       <buildNumber>1</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.1.0-20261225.140947-1</value>
-        <updated>20261225140947</updated>
+        <value>0.1.0-20261230.153218-1</value>
+        <updated>20261230153218</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>module</extension>
+        <value>0.1.0-20261230.153218-1</value>
+        <updated>20261230153218</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.1.0-20261225.140947-1</value>
-        <updated>20261225140947</updated>
-      </snapshotVersion>
-      <snapshotVersion>
-        <extension>module</extension>
-        <value>0.1.0-20261225.140947-1</value>
-        <updated>20261225140947</updated>
+        <value>0.1.0-20261230.153218-1</value>
+        <updated>20261230153218</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>klib</extension>
-        <value>0.1.0-20261225.140947-1</value>
-        <updated>20261225140947</updated>
+        <value>0.1.0-20261230.153218-1</value>
+        <updated>20261230153218</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

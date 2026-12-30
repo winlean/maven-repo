@@ -1,0 +1,93 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../star-music-sdk-ohos/0.1.0-SNAPSHOT/star-music-sdk-ohos-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "star-music-sdk-ohos",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "ohosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "star-music-protocol-ohos",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21-0.2.0-01"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0-0.1.0-07"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0-0.1.0-07"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "star-music-sdk-ohosArm64Main-0.1.0-SNAPSHOT.klib",
+          "url": "star-music-sdk-ohos-arm64-0.1.0-SNAPSHOT.klib",
+          "size": 73311,
+          "sha512": "359f42fe23a7a8fcf0f6041b0213b3e687258b9713919e361bae6e71428ec8d5c8cf6c611c0ea79283aee01cee6f4f92f748c6dc127801fa31140ae5716f162c",
+          "sha256": "2298d97a4271d0af8eb49744294f96dee9fe7332b1a9135bbd595c3a291b645d",
+          "sha1": "b0ee2ff476d8ae1a753894cc2ae981f31105a691",
+          "md5": "c7f9f9dff0577424c32045671b9a940b"
+        }
+      ]
+    },
+    {
+      "name": "ohosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ohos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "star-music-sdk-ohosarm64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "star-music-sdk-ohos-arm64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 16215,
+          "sha512": "279788dd4b534d67c5649aa3d98b94310833f294e7cf0d34afc7cbcaed833d5af6e352896f116c4f3e68c31dbf1f8e4a17b20d3cf696483bb572ce676916cba8",
+          "sha256": "77fd477cb0d6b4bbeb7a45668d4c816b998e1f2a096e3f948cd58dad170c9b12",
+          "sha1": "96cabb3f779b68b168578bd93f9de74b26ff39f0",
+          "md5": "0e486934b5e42d1f4c564dfd5f5b8334"
+        }
+      ]
+    }
+  ]
+}
