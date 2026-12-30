@@ -1,0 +1,81 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../ffmpeg/0.1.0-SNAPSHOT/ffmpeg-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "ffmpeg",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ffmpeg-linuxX64Main-0.1.0-SNAPSHOT.klib",
+          "url": "ffmpeg-linuxx64-0.1.0-SNAPSHOT.klib",
+          "size": 43550,
+          "sha512": "5348675c04f65a8fb5eca0acf7996cf642dbccfaa153c35529d5209519bdbadb19424137477255e86af220b8fae2335b29061737bb1a03845cd6b5d32de3fe2e",
+          "sha256": "07772a3a7d427b9bb0da975cfa3e156f1fd3547d5b8b6145fa7f8d4bac928f97",
+          "sha1": "0fc171d5dd2f843fa4e960874b26fd3eec6f379e",
+          "md5": "4e7954df6f94a59d85e6d6fc48864120"
+        },
+        {
+          "name": "ffmpeg-linuxX64Cinterop-ffmpegbridgeMain-0.1.0-SNAPSHOT.klib",
+          "url": "ffmpeg-linuxx64-0.1.0-SNAPSHOT-cinterop-ffmpegbridge.klib",
+          "size": 1472621,
+          "sha512": "1f4188bad74fe588fd5816f6b5dbff8ff0419177c13f8b43de23698c27346d5844d3042f9876c0be02c3d6780f305f279e0cfc0757cc39ffd00a872cc6b9226b",
+          "sha256": "3249c1f1a2aad91b210de948eac72064ec58d59ecdca438e5186e0a15ed4566d",
+          "sha1": "2a6518c213431e9be20263e3c5ac7975cb91c194",
+          "md5": "a6616e257942f1d68bf5dc9929db5f2f"
+        }
+      ]
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "ffmpeg-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "url": "ffmpeg-linuxx64-0.1.0-SNAPSHOT-sources.jar",
+          "size": 20372,
+          "sha512": "b95230f55ec4da4bbb9af180ebf72f2b29e45ce3b408445300e886af0d07b5104b240464397b73cbab2b16ab9a082b90ec3d23c95b72ba791bbb9c522b7bfef3",
+          "sha256": "81e26219d64bb8fc4919f53f0adea65723d316a86dd1c5cf80189d887a0a60ac",
+          "sha1": "ca32f7d0a4ca5fab931f2f054df7277357946a7e",
+          "md5": "d3622240fb182b287b3e30f04fa59722"
+        }
+      ]
+    }
+  ]
+}
