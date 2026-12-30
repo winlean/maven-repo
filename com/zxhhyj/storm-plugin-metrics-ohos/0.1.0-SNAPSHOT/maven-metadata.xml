@@ -3,38 +3,38 @@
   <groupId>com.zxhhyj</groupId>
   <artifactId>storm-plugin-metrics-ohos</artifactId>
   <versioning>
-    <lastUpdated>20261225133018</lastUpdated>
+    <lastUpdated>20261230153427</lastUpdated>
     <snapshot>
-      <timestamp>20261225.133018</timestamp>
+      <timestamp>20261230.153427</timestamp>
       <buildNumber>1</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
+        <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.1.0-20261225.133018-1</value>
-        <updated>20261225133018</updated>
+        <value>0.1.0-20261230.153427-1</value>
+        <updated>20261230153427</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>module</extension>
+        <value>0.1.0-20261230.153427-1</value>
+        <updated>20261230153427</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>jar</extension>
+        <value>0.1.0-20261230.153427-1</value>
+        <updated>20261230153427</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>kotlin-tooling-metadata</classifier>
         <extension>json</extension>
-        <value>0.1.0-20261225.133018-1</value>
-        <updated>20261225133018</updated>
-      </snapshotVersion>
-      <snapshotVersion>
-        <classifier>sources</classifier>
-        <extension>jar</extension>
-        <value>0.1.0-20261225.133018-1</value>
-        <updated>20261225133018</updated>
-      </snapshotVersion>
-      <snapshotVersion>
-        <extension>module</extension>
-        <value>0.1.0-20261225.133018-1</value>
-        <updated>20261225133018</updated>
+        <value>0.1.0-20261230.153427-1</value>
+        <updated>20261230153427</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.1.0-20261225.133018-1</value>
-        <updated>20261225133018</updated>
+        <value>0.1.0-20261230.153427-1</value>
+        <updated>20261230153427</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
