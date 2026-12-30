@@ -37,11 +37,11 @@
         {
           "name": "taglib-jvm-0.1.0-SNAPSHOT.jar",
           "url": "taglib-jvm-0.1.0-SNAPSHOT.jar",
-          "size": 2154925,
-          "sha512": "2fe193de917c9da418c253b8ce776efc0b7bbf58cb201867beab23a0ea58415dd1c099856c76247181f3e11eaeb8bba5d71007198ee9e95bceba8be36caa43fb",
-          "sha256": "06ffcdb6cf165bd9366d7fe84ead4a802b2fc9c3462ef8624b8d24b718eb21da",
-          "sha1": "b6fcf0f466cc5fa198f3c6d794893190cc430940",
-          "md5": "27941597108123383b1655a6af12c1a9"
+          "size": 2154887,
+          "sha512": "9a14fd64bc68516d43125667ed4c6ea2d0a2df004404a0673accf414ce7b7e51bd468c7b756de172be7cd2e1fc99a1b1f13b8befd2a3e26ba10604ad24d9bb39",
+          "sha256": "e79111c5b8efd26986a6b64e514546b236f50f48ee344d6a5ee564c5c454c4e7",
+          "sha1": "319a13162d2f4f0dcdd3fc98a4327526ea7e0522",
+          "md5": "5394d84aa4d43cd32198980de521edea"
         }
       ]
     },
@@ -81,11 +81,11 @@
         {
           "name": "taglib-jvm-0.1.0-SNAPSHOT.jar",
           "url": "taglib-jvm-0.1.0-SNAPSHOT.jar",
-          "size": 2154925,
-          "sha512": "2fe193de917c9da418c253b8ce776efc0b7bbf58cb201867beab23a0ea58415dd1c099856c76247181f3e11eaeb8bba5d71007198ee9e95bceba8be36caa43fb",
-          "sha256": "06ffcdb6cf165bd9366d7fe84ead4a802b2fc9c3462ef8624b8d24b718eb21da",
-          "sha1": "b6fcf0f466cc5fa198f3c6d794893190cc430940",
-          "md5": "27941597108123383b1655a6af12c1a9"
+          "size": 2154887,
+          "sha512": "9a14fd64bc68516d43125667ed4c6ea2d0a2df004404a0673accf414ce7b7e51bd468c7b756de172be7cd2e1fc99a1b1f13b8befd2a3e26ba10604ad24d9bb39",
+          "sha256": "e79111c5b8efd26986a6b64e514546b236f50f48ee344d6a5ee564c5c454c4e7",
+          "sha1": "319a13162d2f4f0dcdd3fc98a4327526ea7e0522",
+          "md5": "5394d84aa4d43cd32198980de521edea"
         }
       ]
     },
@@ -104,11 +104,11 @@
         {
           "name": "taglib-jvm-0.1.0-SNAPSHOT-sources.jar",
           "url": "taglib-jvm-0.1.0-SNAPSHOT-sources.jar",
-          "size": 48191,
-          "sha512": "83a9a852e0a3ca77d2fee423cfb0d3e5b18fcf85b1fc3cb33c80f3723fa27749b68c3e135e05481cd0c1ff9b3be1825b51296903cd286975c8b207f35a2145ba",
-          "sha256": "e45435b118925db5b2d054bafca63adaa406edfde4ec9dd9e3cca7e8321c05f0",
-          "sha1": "8c756cfb49d0080f619b50a373f3850b0617a992",
-          "md5": "3cb210ea3a8791bc0228d9c3a2190e5b"
+          "size": 48205,
+          "sha512": "28b3182a0f707db0e6a6e7b3d7cb004ab39417d3625b21f1f7fe958542ba3b9087ae33bc8a36f850b5c8435eced1ef8b503e79b36b709ad707958451b09e52b8",
+          "sha256": "ed80bfaf4262350fbd92bc01c1b20673d5e20db6229b964e65172666179041fe",
+          "sha1": "16c5dc07d851abad968e9f9332fd9730bd7b43b3",
+          "md5": "0561d67eef2873bed258c4b72a491954"
         }
       ]
     }
