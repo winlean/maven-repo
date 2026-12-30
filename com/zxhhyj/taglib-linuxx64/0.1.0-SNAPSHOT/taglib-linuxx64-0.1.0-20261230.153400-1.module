@@ -60,11 +60,11 @@
         {
           "name": "taglib-linuxX64Cinterop-taglibbridgeMain-0.1.0-SNAPSHOT.klib",
           "url": "taglib-linuxx64-0.1.0-SNAPSHOT-cinterop-taglibbridge.klib",
-          "size": 1109386,
-          "sha512": "09a845ff90a2191f405637bc3a25e1d81a3c66f339c7d56e2c1b1ec77cbc97aa0dcc1639c3e2c7968ae121e733e9d1876407254a3d79256d476142c9fdc73225",
-          "sha256": "0e6433c3224ee671148e91dcd7b242ac687330c072df690a81eb32ca4e26c773",
-          "sha1": "e76d72366016e5c8d228918bb4def9a5e814d258",
-          "md5": "af99a94452cd7469e1d7b26e26e4d5b4"
+          "size": 1109364,
+          "sha512": "857f71b68c52dc4cb2a867b5906b23bb065f66f8b2c9694417c93134ed0b9819a5250e1f2422f9d8a3e349b1401416b0644956ecc0de5ad5014877b81462b45d",
+          "sha256": "3ffea9b38f61893f95e343baa50db74e1d3674ab9e5f5dfb1313a3b634e8286c",
+          "sha1": "98e9480d6510f9b711abd6a579a5117a5f71b52e",
+          "md5": "5e604ba869961fa8f172ce9b1df49b92"
         }
       ]
     },
