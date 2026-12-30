@@ -3,32 +3,32 @@
   <groupId>com.zxhhyj</groupId>
   <artifactId>star-ui-tokens-wasm-js</artifactId>
   <versioning>
-    <lastUpdated>20261230152115</lastUpdated>
+    <lastUpdated>20261230205230</lastUpdated>
     <snapshot>
-      <timestamp>20261230.152115</timestamp>
+      <timestamp>20261230.205230</timestamp>
       <buildNumber>1</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.1.0-20261230.152115-1</value>
-        <updated>20261230152115</updated>
+        <value>0.1.0-20261230.205230-1</value>
+        <updated>20261230205230</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>klib</extension>
-        <value>0.1.0-20261230.152115-1</value>
-        <updated>20261230152115</updated>
+        <value>0.1.0-20261230.205230-1</value>
+        <updated>20261230205230</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.1.0-20261230.152115-1</value>
-        <updated>20261230152115</updated>
+        <value>0.1.0-20261230.205230-1</value>
+        <updated>20261230205230</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>module</extension>
-        <value>0.1.0-20261230.152115-1</value>
-        <updated>20261230152115</updated>
+        <value>0.1.0-20261230.205230-1</value>
+        <updated>20261230205230</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
