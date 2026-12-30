@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../star-music-sdk/0.1.0-SNAPSHOT/star-music-sdk-0.1.0-SNAPSHOT.module",
+    "group": "com.zxhhyj",
+    "module": "star-music-sdk",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "star-music-protocol",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "star-music-sdk.aar",
+          "url": "star-music-sdk-android-0.1.0-SNAPSHOT.aar",
+          "size": 116618,
+          "sha512": "ed06336951cd332b4bddfaf5765480c6af66b88ae175d13f3e526709cf54ed9b90e0047a88638540e3ce402b4fffb8f718c43bcfed281a596bb55279c56655fa",
+          "sha256": "8aab620c8f9318500a9fc0c5cfae8325ff7eef600db0279c7d252810b4108354",
+          "sha1": "33ca422e5e3401bb51387eedda2d16d783d440e0",
+          "md5": "cf7a4909fb193a17178a80bb3c7911df"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "star-music-protocol",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "star-music-sdk.aar",
+          "url": "star-music-sdk-android-0.1.0-SNAPSHOT.aar",
+          "size": 116618,
+          "sha512": "ed06336951cd332b4bddfaf5765480c6af66b88ae175d13f3e526709cf54ed9b90e0047a88638540e3ce402b4fffb8f718c43bcfed281a596bb55279c56655fa",
+          "sha256": "8aab620c8f9318500a9fc0c5cfae8325ff7eef600db0279c7d252810b4108354",
+          "sha1": "33ca422e5e3401bb51387eedda2d16d783d440e0",
+          "md5": "cf7a4909fb193a17178a80bb3c7911df"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "star-music-sdk-android-0.1.0-SNAPSHOT-sources.jar",
+          "url": "star-music-sdk-android-0.1.0-SNAPSHOT-sources.jar",
+          "size": 16580,
+          "sha512": "f339b8d3f56ff0d2446c5d2d8c78e5798affa24ae43e99ec29ae536bb7292eca80d3ac7a2903914c398869ceba3a349a6b5376096bdad3efc823ea2bad1e1c06",
+          "sha256": "0a7c1ea07bd485753042e2307957cf20235941e6d4f5f241abbc97279ec244c2",
+          "sha1": "f31c7d9e1cc625fcdfc32aace16ec8e8c8b30a6b",
+          "md5": "fe3a8d29ac0638ab7add5000b987562d"
+        }
+      ]
+    }
+  ]
+}

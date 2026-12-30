@@ -1,0 +1,226 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.zxhhyj",
+    "module": "star-music-sdk",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.zxhhyj",
+          "module": "star-music-protocol",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "star-music-sdk-metadata-0.1.0-SNAPSHOT.jar",
+          "url": "star-music-sdk-0.1.0-SNAPSHOT.jar",
+          "size": 8894,
+          "sha512": "56cb1099d0d2f0c119ecc1f4eab4f66c7d8933b1aa92b50951240ac46ec886cd3947556e92c01d4585d85f2e270354ba4db8d7e6f0b33fc9fabea614b7260aa3",
+          "sha256": "b1b34bc8637d2ff8e9b89e0e5d9bd1b0c29980ab234d7d1e9a8eff565c8f4020",
+          "sha1": "d5040bb573e9bf80cbd2aa87c17a52a48f690cc9",
+          "md5": "45733a42e40044c7950fca8cb5f177fd"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "star-music-sdk-kotlin-0.1.0-SNAPSHOT-sources.jar",
+          "url": "star-music-sdk-0.1.0-SNAPSHOT-sources.jar",
+          "size": 16580,
+          "sha512": "f339b8d3f56ff0d2446c5d2d8c78e5798affa24ae43e99ec29ae536bb7292eca80d3ac7a2903914c398869ceba3a349a6b5376096bdad3efc823ea2bad1e1c06",
+          "sha256": "0a7c1ea07bd485753042e2307957cf20235941e6d4f5f241abbc97279ec244c2",
+          "sha1": "f31c7d9e1cc625fcdfc32aace16ec8e8c8b30a6b",
+          "md5": "fe3a8d29ac0638ab7add5000b987562d"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../star-music-sdk-android/0.1.0-SNAPSHOT/star-music-sdk-android-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "star-music-sdk-android",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../star-music-sdk-android/0.1.0-SNAPSHOT/star-music-sdk-android-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "star-music-sdk-android",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../star-music-sdk-android/0.1.0-SNAPSHOT/star-music-sdk-android-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "star-music-sdk-android",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../star-music-sdk-jvm/0.1.0-SNAPSHOT/star-music-sdk-jvm-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "star-music-sdk-jvm",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../star-music-sdk-jvm/0.1.0-SNAPSHOT/star-music-sdk-jvm-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "star-music-sdk-jvm",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../star-music-sdk-jvm/0.1.0-SNAPSHOT/star-music-sdk-jvm-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "star-music-sdk-jvm",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../star-music-sdk-wasm-js/0.1.0-SNAPSHOT/star-music-sdk-wasm-js-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "star-music-sdk-wasm-js",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../star-music-sdk-wasm-js/0.1.0-SNAPSHOT/star-music-sdk-wasm-js-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "star-music-sdk-wasm-js",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../star-music-sdk-wasm-js/0.1.0-SNAPSHOT/star-music-sdk-wasm-js-0.1.0-SNAPSHOT.module",
+        "group": "com.zxhhyj",
+        "module": "star-music-sdk-wasm-js",
+        "version": "0.1.0-SNAPSHOT"
+      }
+    }
+  ]
+}
