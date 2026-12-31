@@ -38,10 +38,10 @@
           "name": "taglib-jvm-0.1.0-SNAPSHOT.jar",
           "url": "taglib-jvm-0.1.0-SNAPSHOT.jar",
           "size": 2154887,
-          "sha512": "9a14fd64bc68516d43125667ed4c6ea2d0a2df004404a0673accf414ce7b7e51bd468c7b756de172be7cd2e1fc99a1b1f13b8befd2a3e26ba10604ad24d9bb39",
-          "sha256": "e79111c5b8efd26986a6b64e514546b236f50f48ee344d6a5ee564c5c454c4e7",
-          "sha1": "319a13162d2f4f0dcdd3fc98a4327526ea7e0522",
-          "md5": "5394d84aa4d43cd32198980de521edea"
+          "sha512": "f5a29bf249b1cfea6afe4961cef832af0c78f7b7279b73235032fa5435e80d6a324edaed5799672ba952679ed87083d7d9ee48b6eb75fad84f134c1b316a78b2",
+          "sha256": "f759b963280fd262dc465419641c214e2a35643fc7be3de1ee69ae601c2bb6e8",
+          "sha1": "e60c4e4c5b73d07d4f79280858e37e050ed15a1b",
+          "md5": "e92f48421f0e6855ce85afdbcab91f1d"
         }
       ]
     },
@@ -82,10 +82,10 @@
           "name": "taglib-jvm-0.1.0-SNAPSHOT.jar",
           "url": "taglib-jvm-0.1.0-SNAPSHOT.jar",
           "size": 2154887,
-          "sha512": "9a14fd64bc68516d43125667ed4c6ea2d0a2df004404a0673accf414ce7b7e51bd468c7b756de172be7cd2e1fc99a1b1f13b8befd2a3e26ba10604ad24d9bb39",
-          "sha256": "e79111c5b8efd26986a6b64e514546b236f50f48ee344d6a5ee564c5c454c4e7",
-          "sha1": "319a13162d2f4f0dcdd3fc98a4327526ea7e0522",
-          "md5": "5394d84aa4d43cd32198980de521edea"
+          "sha512": "f5a29bf249b1cfea6afe4961cef832af0c78f7b7279b73235032fa5435e80d6a324edaed5799672ba952679ed87083d7d9ee48b6eb75fad84f134c1b316a78b2",
+          "sha256": "f759b963280fd262dc465419641c214e2a35643fc7be3de1ee69ae601c2bb6e8",
+          "sha1": "e60c4e4c5b73d07d4f79280858e37e050ed15a1b",
+          "md5": "e92f48421f0e6855ce85afdbcab91f1d"
         }
       ]
     },
