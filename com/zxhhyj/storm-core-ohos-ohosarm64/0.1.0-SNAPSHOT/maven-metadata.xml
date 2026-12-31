@@ -3,32 +3,32 @@
   <groupId>com.zxhhyj</groupId>
   <artifactId>storm-core-ohos-ohosarm64</artifactId>
   <versioning>
-    <lastUpdated>20261230192646</lastUpdated>
+    <lastUpdated>20261231081811</lastUpdated>
     <snapshot>
-      <timestamp>20261230.192646</timestamp>
+      <timestamp>20261231.081811</timestamp>
       <buildNumber>1</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
+        <extension>klib</extension>
+        <value>0.1.0-20261231.081811-1</value>
+        <updated>20261231081811</updated>
+      </snapshotVersion>
+      <snapshotVersion>
         <extension>pom</extension>
-        <value>0.1.0-20261230.192646-1</value>
-        <updated>20261230192646</updated>
+        <value>0.1.0-20261231.081811-1</value>
+        <updated>20261231081811</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>module</extension>
-        <value>0.1.0-20261230.192646-1</value>
-        <updated>20261230192646</updated>
-      </snapshotVersion>
-      <snapshotVersion>
-        <extension>klib</extension>
-        <value>0.1.0-20261230.192646-1</value>
-        <updated>20261230192646</updated>
+        <value>0.1.0-20261231.081811-1</value>
+        <updated>20261231081811</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.1.0-20261230.192646-1</value>
-        <updated>20261230192646</updated>
+        <value>0.1.0-20261231.081811-1</value>
+        <updated>20261231081811</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
