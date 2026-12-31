@@ -38,10 +38,10 @@
           "name": "ffmpeg-jvm-0.1.0-SNAPSHOT.jar",
           "url": "ffmpeg-jvm-0.1.0-SNAPSHOT.jar",
           "size": 2410199,
-          "sha512": "3ab1becb5f68a7ce302a89fae1f45e0ef09b6520b665d297b2258522431e3a69802aac1d4014f0ab87743e240916ad957640632f614c0fc802bc5f34ba8c03a1",
-          "sha256": "fc05514bf44199e3941f6bb22f2b8640f98d1463b1699c9fa48b04ab3e0ed68d",
-          "sha1": "8d4bbfa3e3ab40f26d135018fccd334fe68ac4e4",
-          "md5": "3b049af910321f78e73c5c18aa9c08ea"
+          "sha512": "885523d80eaeb8b6f7db8e0f4c02a3859058f4e812592d4b064cd20f7dc36c3bf0af0ef72bb074ff944ce8dc89ad33a9ca87e1aa175f3746bc101099c5e5e64d",
+          "sha256": "4a39af021486ef4606713fc6c9e0b10f3032477fc5c9e1784d5f48345cc734d4",
+          "sha1": "8b0e3cfff7a1013d423fdd4bc533e29e29d062b1",
+          "md5": "5222d41cb5222e194ea9320d1484fe8d"
         }
       ]
     },
@@ -68,10 +68,10 @@
           "name": "ffmpeg-jvm-0.1.0-SNAPSHOT.jar",
           "url": "ffmpeg-jvm-0.1.0-SNAPSHOT.jar",
           "size": 2410199,
-          "sha512": "3ab1becb5f68a7ce302a89fae1f45e0ef09b6520b665d297b2258522431e3a69802aac1d4014f0ab87743e240916ad957640632f614c0fc802bc5f34ba8c03a1",
-          "sha256": "fc05514bf44199e3941f6bb22f2b8640f98d1463b1699c9fa48b04ab3e0ed68d",
-          "sha1": "8d4bbfa3e3ab40f26d135018fccd334fe68ac4e4",
-          "md5": "3b049af910321f78e73c5c18aa9c08ea"
+          "sha512": "885523d80eaeb8b6f7db8e0f4c02a3859058f4e812592d4b064cd20f7dc36c3bf0af0ef72bb074ff944ce8dc89ad33a9ca87e1aa175f3746bc101099c5e5e64d",
+          "sha256": "4a39af021486ef4606713fc6c9e0b10f3032477fc5c9e1784d5f48345cc734d4",
+          "sha1": "8b0e3cfff7a1013d423fdd4bc533e29e29d062b1",
+          "md5": "5222d41cb5222e194ea9320d1484fe8d"
         }
       ]
     },

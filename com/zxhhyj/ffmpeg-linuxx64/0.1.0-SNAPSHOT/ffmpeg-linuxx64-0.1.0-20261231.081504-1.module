@@ -46,11 +46,11 @@
         {
           "name": "ffmpeg-linuxX64Cinterop-ffmpegbridgeMain-0.1.0-SNAPSHOT.klib",
           "url": "ffmpeg-linuxx64-0.1.0-SNAPSHOT-cinterop-ffmpegbridge.klib",
-          "size": 1472621,
-          "sha512": "1f4188bad74fe588fd5816f6b5dbff8ff0419177c13f8b43de23698c27346d5844d3042f9876c0be02c3d6780f305f279e0cfc0757cc39ffd00a872cc6b9226b",
-          "sha256": "3249c1f1a2aad91b210de948eac72064ec58d59ecdca438e5186e0a15ed4566d",
-          "sha1": "2a6518c213431e9be20263e3c5ac7975cb91c194",
-          "md5": "a6616e257942f1d68bf5dc9929db5f2f"
+          "size": 1472620,
+          "sha512": "4d815cad6866562ff56c3845cc75a4da472a61bb9b3cf985f5036a98a971e437d418f72e5b86e9d11d36d2e90a0fb2e54097e5c9a828b1f43b6f19b2a1546eb6",
+          "sha256": "2d8dcf72b033844d005615a4079401aedf582d8822f0e9fd3c73ee2ca7080b85",
+          "sha1": "46a7a7ecded1ae3df3e5236ef551070a0879c578",
+          "md5": "e5bdcb4f48dbf1422e2af0cc24a754a6"
         }
       ]
     },
