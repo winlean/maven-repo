@@ -3,38 +3,38 @@
   <groupId>com.zxhhyj</groupId>
   <artifactId>star-ui-compose-ohos</artifactId>
   <versioning>
-    <lastUpdated>20261230205827</lastUpdated>
+    <lastUpdated>20261231083243</lastUpdated>
     <snapshot>
-      <timestamp>20261230.205827</timestamp>
+      <timestamp>20261231.083243</timestamp>
       <buildNumber>1</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>0.1.0-20261230.205827-1</value>
-        <updated>20261230205827</updated>
-      </snapshotVersion>
-      <snapshotVersion>
-        <extension>pom</extension>
-        <value>0.1.0-20261230.205827-1</value>
-        <updated>20261230205827</updated>
-      </snapshotVersion>
-      <snapshotVersion>
-        <extension>module</extension>
-        <value>0.1.0-20261230.205827-1</value>
-        <updated>20261230205827</updated>
-      </snapshotVersion>
-      <snapshotVersion>
-        <classifier>sources</classifier>
-        <extension>jar</extension>
-        <value>0.1.0-20261230.205827-1</value>
-        <updated>20261230205827</updated>
+        <value>0.1.0-20261231.083243-1</value>
+        <updated>20261231083243</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>kotlin-tooling-metadata</classifier>
         <extension>json</extension>
-        <value>0.1.0-20261230.205827-1</value>
-        <updated>20261230205827</updated>
+        <value>0.1.0-20261231.083243-1</value>
+        <updated>20261231083243</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>0.1.0-20261231.083243-1</value>
+        <updated>20261231083243</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <classifier>sources</classifier>
+        <extension>jar</extension>
+        <value>0.1.0-20261231.083243-1</value>
+        <updated>20261231083243</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>module</extension>
+        <value>0.1.0-20261231.083243-1</value>
+        <updated>20261231083243</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
